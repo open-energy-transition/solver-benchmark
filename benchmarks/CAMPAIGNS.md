@@ -163,6 +163,16 @@ The script then asks whether to run the campaign now. `run_local.sh` runs the pr
 bash infrastructure/local/benchmarks/<run-id>/run_local.sh
 ```
 
+## Checking the objective values
+
+After a campaign, check that the solvers agree on the objective value of each problem:
+
+```bash
+pixi run -e benchmarks python tests/check_objectives.py --output objective_check.csv
+```
+
+It reads `results/benchmark_results.csv` and the problem classes in `results/metadata.yaml`, and flags the "ok" runs whose objective differs from the other solvers' by more than a relative tolerance (`--lp-tol`, default 1e-5, and `--milp-tol`, default 1e-3). Problems that only one solver solved are reported but not flagged; if two solvers disagree, both are flagged. `--fail-on-flag` makes it exit with 1 when a run is flagged. The docstring of the script describes the voting rules.
+
 ## Running your own problems
 
 To run your own problems, write a YAML file with their size, their problem class and their URL or, for local runs, their path:
