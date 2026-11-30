@@ -28,7 +28,9 @@ def load_results(folder: str | list[str]) -> tuple[pd.DataFrame, pd.DataFrame]:
     Notes
     -----
     Normalizes historical CSVs' "Benchmark" column to "Problem" on load, so
-    old and new result files can be mixed in the same `folder`.
+    old and new result files can be mixed in the same `folder`. Historical
+    reference-benchmark rows have the Size "reference", which names no
+    instance, so their Problem is "reference-benchmark", as in new files.
     """
     folders = folder if isinstance(folder, list) else [folder]
     csv_files = [p for f in folders for p in Path(f).glob("*.csv")]
@@ -56,6 +58,8 @@ def load_results(folder: str | list[str]) -> tuple[pd.DataFrame, pd.DataFrame]:
         results.loc[old_format, "Problem"] = (
             results.loc[old_format, "Benchmark"] + "-" + results.loc[old_format, "Size"]
         )
+        old_reference = results["Benchmark"] == "reference-benchmark"
+        results.loc[old_reference, "Problem"] = "reference-benchmark"
         results = results.drop(columns=["Benchmark"])
 
     # Remove reference benchmark
