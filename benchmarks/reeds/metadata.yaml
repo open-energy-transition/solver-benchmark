@@ -17,6 +17,7 @@ problems:
     Temporal resolution: 416 time slices
     Realistic: true
     Realistic motivation: This spatiotemporal resolution is used in the ReEDS Standard Scenarios studies (https://docs.nlr.gov/docs/fy25osti/92256.pdf)
+    Skip because: Redundant (represented by the new 90-zone ReEDS standard)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -155,6 +156,7 @@ problems:
     Temporal resolution: 8760 hours
     Realistic: false
     Realistic motivation:
+    Skip because: Redundant (alternative hourly representation of ISONE)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -224,6 +226,7 @@ problems:
     Temporal resolution: 8760 time slices
     Realistic: false
     Realistic motivation:
+    Skip because: Redundant (alternative hourly representation of ERCOT)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
