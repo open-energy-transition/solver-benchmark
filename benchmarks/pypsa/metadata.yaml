@@ -400,6 +400,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and v2 solver performance to pypsa-eur-elec-trex_vopt-100-12h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -454,6 +455,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and v2 solver performance to pypsa-eur-elec-trex_copt-100-12h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -584,6 +586,7 @@ problems:
     Spatial resolution: 50 nodes
     Temporal resolution: 24 hours
     Realistic: false
+    Skip because: Redundant (similar structure and v2 solver performance to pypsa-eur-sec-trex_copt-50-24h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Electric, Heating, Transport, Industry, Hydrogen, Biomass
@@ -2074,6 +2077,7 @@ problems:
     Spatial resolution: 6 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2100,6 +2104,7 @@ problems:
     Spatial resolution: 8 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2152,6 +2157,7 @@ problems:
     Spatial resolution: 12 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2178,6 +2184,7 @@ problems:
     Spatial resolution: 14 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2204,6 +2211,7 @@ problems:
     Spatial resolution: 16 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2230,6 +2238,7 @@ problems:
     Spatial resolution: 18 nodes
     Temporal resolution: 1 hour
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2286,6 +2295,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2314,6 +2324,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2342,6 +2353,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2370,6 +2382,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2426,6 +2439,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2454,6 +2468,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2482,6 +2497,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2510,6 +2526,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2566,6 +2583,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2594,6 +2612,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2622,6 +2641,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2650,6 +2670,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2706,6 +2727,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2734,6 +2756,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2762,6 +2785,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2790,6 +2814,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -2954,6 +2979,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and v2 solver performance to pypsa-de-elec-trex_copt-50-1h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -3470,6 +3496,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and v2 solver performance to pypsa-de-elec-trex_copt-dfp-50-1h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -3916,6 +3943,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and no successful v2 solves, represented by pypsa-de-sec-trex_copt-50-1h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Electric, Heating, Transport, Industry, Hydrogen, Biomass

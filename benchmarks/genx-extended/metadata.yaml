@@ -82,6 +82,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (similar structure and v2 solver performance to genx-elec_co2-15-168h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
