@@ -23,7 +23,7 @@
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tanstack/react-table": "^8.20.6",
-    "@tanstack/react-virtual": "^3.14.24",
+    "@tanstack/react-virtual": "^3.14.28",
     "compare-versions": "^6.1.1",
     "d3": "^7.9.0",
     "gray-matter": "^4.0.3",
@@ -53,8 +53,8 @@
     "yaml": ">=2.9.1"
   },
   "devDependencies": {
-    "@axe-core/cli": "^4.14.0",
-    "@axe-core/react": "^4.14.0",
+    "@axe-core/cli": "^4.14.1",
+    "@axe-core/react": "^4.14.1",
     "@eslint/eslintrc": "^3",
     "@types/d3": "^7.4.3",
     "@types/js-yaml": "^4.0.9",
@@ -67,8 +67,8 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "eslint-plugin-jsx-a11y": "^6.10.2",
-    "postcss": ">=8.5.32",
-    "selenium-webdriver": "^4.50.0",
+    "postcss": ">=8.5.33",
+    "selenium-webdriver": "^4.54.0",
     "tailwindcss": "^3.4.18",
     "typescript": "^6"
   },
