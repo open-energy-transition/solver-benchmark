@@ -21,7 +21,7 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.10.1
+    rev: v3.10.2
     hooks:
       - id: prettier
         types_or: [javascript, jsx, ts, tsx]
@@ -30,7 +30,7 @@ repos:
         language_version: 18.18.0
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-dependabot
       - id: check-github-workflows
