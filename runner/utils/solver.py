@@ -460,6 +460,17 @@ def main(
                 objective = recovered["objective"]
 
         objective = _normalize_objective(objective)
+
+        # Only report objectives backed by a feasible primal solution.
+        adapter = SOLVER_ADAPTERS.get(solver_package)
+        if (
+            solver_model is not None
+            and adapter is not None
+            and adapter.has_feasible_solution is not None
+            and not adapter.has_feasible_solution(solver_model)
+        ):
+            objective = None
+
         status_value = raw_status
         solver_timed_out = _solver_timed_out(solver_model, solver_package)
 
