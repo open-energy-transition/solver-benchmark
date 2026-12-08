@@ -204,6 +204,7 @@ problems:
     Temporal resolution: 64 time slices
     Realistic: true
     Realistic motivation: Designed for comprehensive European scenario analyses.
+    Skip because: Redundant (similar structure and v2 solver performance to the CO2-constrained variant)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Power, Heating
