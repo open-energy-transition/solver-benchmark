@@ -58,6 +58,11 @@ class TestNativeModelIntegerValues:
         model.getSolution.return_value = SimpleNamespace(
             value_valid=True, col_value=[1.4, 2.0, 3.9]
         )
+        model.getInfo.return_value = SimpleNamespace(
+            primal_solution_status=(
+                fake_highspy.SolutionStatus.kSolutionStatusFeasible
+            ),
+        )
         model.getLp.return_value = SimpleNamespace(
             col_names_=["x", "y", "z"],
             integrality_=["integer", "integer", "continuous"],

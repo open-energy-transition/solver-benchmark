@@ -86,6 +86,15 @@ def reported_runtime(model: Any) -> float:
     return model.getRunTime()
 
 
+def has_feasible_solution(model: Any) -> bool:
+    """Return whether HiGHS has a feasible primal solution."""
+    return (
+        model.getSolution().value_valid
+        and model.getInfo().primal_solution_status
+        == _highspy.SolutionStatus.kSolutionStatusFeasible
+    )
+
+
 def integer_values(
     model: Any, problem_fn: Path, solution_fn: Path
 ) -> dict[str, float] | None:
@@ -94,9 +103,9 @@ def integer_values(
     HiGHS has no separate binary type, so binaries are ``kInteger`` too.
     Returns None if HiGHS has no valid primal solution.
     """
-    solution = model.getSolution()
-    if not solution.value_valid:
+    if not has_feasible_solution(model):
         return None
+    solution = model.getSolution()
     lp = model.getLp()
     # Not strict: HiGHS leaves `integrality_` empty for an LP, so zip() stops
     # right away and the result is {} (no integer variables), as intended.

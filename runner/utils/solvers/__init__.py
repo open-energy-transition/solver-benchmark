@@ -38,8 +38,8 @@ _REQUIRED_ATTRS = (
     "integer_values",
     "solver_version",
 )
-# Optional: only solvers whose output linopy can fail to parse define these
-_OPTIONAL_ATTRS = ("recover_result", "timed_out")
+# Optional solver-specific hooks.
+_OPTIONAL_ATTRS = ("recover_result", "timed_out", "has_feasible_solution")
 
 
 @dataclass(frozen=True)
@@ -68,6 +68,9 @@ class SolverAdapter:
         Return the version of the solver library (or program) the current
         env actually loads, as the solver itself reports it, rather than the
         version of an installed package (see `env.check_solver_versions`).
+    has_feasible_solution : Callable[[Any], bool] | None
+        Optional check for a feasible primal solution. Used to prevent
+        reporting an objective when no feasible solution exists.
     recover_result : Callable[[Path, Path], dict[str, Any] | None] | None
         Optional. Given the problem and solution files, return the
         solve's ``status``, ``condition`` and ``objective`` read straight
@@ -83,6 +86,7 @@ class SolverAdapter:
     solver_version: Callable[[], str]
     recover_result: Callable[[Path, Path], dict[str, Any] | None] | None = None
     timed_out: Callable[[Any], bool] | None = None
+    has_feasible_solution: Callable[[Any], bool] | None = None
 
 
 def _discover_adapters() -> dict[str, SolverAdapter]:
