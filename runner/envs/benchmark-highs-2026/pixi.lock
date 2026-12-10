@@ -16,8 +16,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/bottleneck-1.6.0-np2py314h56abb78_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/brotli-python-1.2.0-py314h3de4e8d_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-1.15.1-np2py314h6477eea_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-extras-1.15.1-np2py314h0c2d62b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-1.16.1-np2py314h902a595_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-extras-1.16.1-np2py314ha50c483_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/icu-78.3-h54a6638_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-default_hbd61a6d_102.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libblas-3.11.0-9_h4a7cf45_openblas.conda
@@ -146,36 +146,37 @@ packages:
     - bzip2 >=1.0.8,<2.0a0
   size: 257808
   timestamp: 1785906269155
-- conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-1.15.1-np2py314h6477eea_0.conda
-  sha256: c89d3b47e9fa705f7b30169432aebd19513f17b49bcd7a2b86df0b9ec6b7bc50
-  md5: e8f7b1ed895d15c79baca5d6090ebafd
+- conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-1.16.1-np2py314h902a595_0.conda
+  sha256: 246b932f06c48d4db5b1958ca7e56689d804a6d82c1fbbfdff88cb84d6f74556
+  md5: 3b640efec28a884fe4c26c1437337831
   depends:
   - python
   - numpy
-  - libstdcxx >=14
-  - libgcc >=14
+  - libstdcxx >=15
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
   - python_abi 3.14.* *_cp314
+  - libzlib >=1.3.2,<2.0a0
   license: MIT
   license_family: MIT
   run_exports: {}
-  size: 4663680
-  timestamp: 1783954802131
-- conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-extras-1.15.1-np2py314h0c2d62b_0.conda
-  sha256: 2d1289424a3cfdfb9b2ff8a4b06cb664f196b3448b6417341a4325f90c2c5270
-  md5: b39de60fcd5ba6adad99c5baba317877
+  size: 2916013
+  timestamp: 1796305093584
+- conda: https://conda.anaconda.org/conda-forge/linux-64/highspy-extras-1.16.1-np2py314ha50c483_0.conda
+  sha256: cbe23f43c3870d06673cda1b04114b80ef405774c415db1e4a40b986a1f44eaf
+  md5: c4f3cc2c844c2a54e756d78525383d43
   depends:
   - python
   - numpy
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - libgcc >=14
-  - libstdcxx >=14
-  - libopenblas >=0.3.33,<1.0a0
+  - libstdcxx >=15
+  - libopenblas >=0.3.34,<1.0a0
   - python_abi 3.14.* *_cp314
   license: Apache-2.0 AND BSD-3-Clause
   run_exports: {}
-  size: 76455
-  timestamp: 1783954802131
+  size: 87773
+  timestamp: 1796305093584
 - conda: https://conda.anaconda.org/conda-forge/linux-64/icu-78.3-h54a6638_2.conda
   sha256: d7c260b7e1cf22ce04d6ba8a86eabf4e6c50bc96a5c27fe2ecb32298af3e88eb
   md5: 4ef4b977bb216a3001a3334696a80850
