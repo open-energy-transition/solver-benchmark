@@ -77,7 +77,9 @@ def is_mip(model: Any) -> bool:
 
 
 def mip_gap(model: Any, log_fn: Path) -> float | None:
-    """HiGHS's own reported MIP gap, if present."""
+    """HiGHS's reported MIP gap when a feasible incumbent exists."""
+    if not has_feasible_solution(model):
+        return None
     return getattr(model.getInfo(), "mip_gap", None)
 
 
@@ -87,7 +89,14 @@ def reported_runtime(model: Any) -> float:
 
 
 def has_feasible_solution(model: Any) -> bool:
-    """Return whether HiGHS has a feasible primal solution."""
+    """Return whether HiGHS has a feasible primal solution.
+
+    Notes
+    -----
+    HiGHS may expose primal values with value_valid=True even when
+    the current solution is infeasible, for example after a time limit.
+    The native primal solution status must also indicate feasibility.
+    """
     return (
         model.getSolution().value_valid
         and model.getInfo().primal_solution_status
