@@ -65,6 +65,7 @@ problems:
     Temporal resolution: 12 time slices (4 seasons, 3 times of day)
     Realistic: true
     Realistic motivation: Designed for comprehensive US scenario analyses (https://github.com/TemoaProject/oeo).
+    Skip because: Redundant (similar structure and v2 solver performance to temoa-US_9R_TS_NZ-9-12ts)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Supply, Electric, Transport, Commercial, Residential, Industry
@@ -113,6 +114,7 @@ problems:
     Temporal resolution: 12 time slices (4 seasons, 3 times of day)
     Realistic: true
     Realistic motivation: Designed for comprehensive US scenario analyses (https://github.com/TemoaProject/oeo).
+    Skip because: Redundant (similar structure and intermediate v2 computational difficulty)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Supply, Electric, Transport, Commercial, Residential, Industry
