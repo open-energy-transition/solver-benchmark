@@ -91,7 +91,7 @@ Fill in the pull request template: what the change does and why, `Fixes #<issue>
 
 Every pull request needs an approval from a [code owner](.github/CODEOWNERS), the maintainers team. Before it is merged, the `CI` check and CodeQL must pass, and every review conversation must be resolved. CI runs only the jobs for the areas your change touches: linting, the metadata checks, the runner tests and sample benchmarks, and the website build and page checks. Labels are added automatically from the files you change.
 
-Dependabot proposes updates of the website's npm packages and of the GitHub Actions every week, and pre-commit.ci updates the pre-commit hooks, so you don't need to update these by hand.
+Dependabot proposes updates of the website's npm packages and of the GitHub Actions every week, a workflow proposes an update of the root `pixi.lock` every Monday, and pre-commit.ci updates the pre-commit hooks, so you don't need to update these by hand. The workflow opens its pull request with the built-in token, so its CI and CodeQL runs start only once a maintainer selects "Approve workflows to run" on it.
 
 ## AI-assisted contributions
 
