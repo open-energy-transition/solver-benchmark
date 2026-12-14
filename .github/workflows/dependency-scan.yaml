@@ -1,0 +1,65 @@
+# Scans installed Python packages in the notebooks and runner environments for
+# known vulnerabilities using Syft (SBOM generation) and Grype (vulnerability
+# scanning). Uploads SARIF results to GitHub Code Scanning. Runs weekly after
+# pixi-update and on workflow dispatch.
+
+name: Dependency Vulnerability Scan
+
+on:
+  schedule:
+    # Tuesdays at 12:00 UTC, day after pixi-update
+    - cron: "0 12 * * 2"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  scan:
+    name: Scan dependencies
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write # to upload SARIF results
+      contents: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pixi
+        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+        with:
+          environments: notebooks runner
+
+      - name: Install Syft
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh | sh -s -- -b /usr/local/bin
+
+      - name: Install Grype
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin
+
+      - name: Generate SBOM and scan notebooks environment
+        run: |
+          syft packages dir:.pixi/envs/notebooks -o json > notebooks-sbom.json
+          grype sbom:notebooks-sbom.json -o sarif --fail-on high > notebooks-results.sarif || true
+
+      - name: Generate SBOM and scan runner environment
+        run: |
+          syft packages dir:.pixi/envs/runner -o json > runner-sbom.json
+          grype sbom:runner-sbom.json -o sarif --fail-on high > runner-results.sarif || true
+
+      - name: Upload notebooks scan results
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        with:
+          sarif_file: notebooks-results.sarif
+          category: notebooks-dependencies
+
+      - name: Upload runner scan results
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        with:
+          sarif_file: runner-results.sarif
+          category: runner-dependencies
