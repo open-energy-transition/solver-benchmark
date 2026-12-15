@@ -527,3 +527,65 @@ class TestMainHighsCompatibility:
 
         assert result["status"] == "ER"
         workaround.assert_called_once_with()
+
+
+class TestMainHighsPrimalFeasibility:
+    """Verify objective reporting against native HiGHS primal feasibility."""
+
+    @pytest.mark.parametrize(
+        ("primal_status", "condition", "objective", "expected_status", "expected"),
+        [
+            (1, "time_limit", 123.0, "TO", None),
+            (2, "time_limit", 123.0, "TO", 123.0),
+            (2, "optimal", 50.0, "ok", 50.0),
+        ],
+    )
+    def test_objective_reporting(
+        self,
+        monkeypatch,
+        capsys,
+        primal_status,
+        condition,
+        objective,
+        expected_status,
+        expected,
+    ):
+        """Preserve objectives only when backed by a feasible primal solution."""
+        fake_highspy = MagicMock()
+        fake_highspy.SolutionStatus.kSolutionStatusFeasible = 2
+        monkeypatch.setattr("runner.utils.solvers.highs._highspy", fake_highspy)
+        monkeypatch.setattr(
+            "runner.utils.solver.use_old_highspy_compatible_statuses",
+            MagicMock(),
+        )
+
+        model = MagicMock()
+        model.getSolution.return_value.value_valid = True
+        model.getInfo.return_value.primal_solution_status = primal_status
+        model.getInfo.return_value.mip_node_count = -1
+        model.getRunTime.return_value = 0.1
+
+        solver_result = MagicMock()
+        solver_result.solver_model = model
+        solver_result.solution.objective = objective
+        solver_result.status.status.value = (
+            "ok" if condition == "optimal" else "warning"
+        )
+        solver_result.status.termination_condition.value = condition
+        solver_result.status.legacy_status = ""
+
+        solver = MagicMock()
+        solver.solve_problem.return_value = solver_result
+        monkeypatch.setattr(
+            "runner.utils.solver.get_solver",
+            lambda *a, **k: (solver, "highs"),
+        )
+
+        main("highs-default", "problem.lp", "1.0", timeout=60)
+
+        result = json.loads(capsys.readouterr().out.strip().splitlines()[-1])
+        assert result["status"] == expected_status
+        assert result["condition"] == (
+            "Timeout" if condition == "time_limit" else condition
+        )
+        assert result["objective"] == expected

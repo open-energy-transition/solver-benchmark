@@ -44,6 +44,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -169,6 +170,7 @@ problems:
     Spatial resolution: 15 nodes
     Temporal resolution: 168 hours
     Realistic: false
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
