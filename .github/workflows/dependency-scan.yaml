@@ -7,7 +7,7 @@ name: Dependency Vulnerability Scan
 
 on:
   schedule:
-    # Tuesdays at 12:00 UTC, day after pixi-update
+    # Tuesdays at 12:00 UTC (one day after the pixi-update)
     - cron: "0 12 * * 2"
   workflow_dispatch:
 
@@ -42,15 +42,20 @@ jobs:
         run: |
           curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin
 
+      - name: Verify Syft and Grype
+        run: |
+          syft version
+          grype version
+
       - name: Generate SBOM and scan notebooks environment
         run: |
           syft packages dir:.pixi/envs/notebooks -o json > notebooks-sbom.json
-          grype sbom:notebooks-sbom.json -o sarif --fail-on high > notebooks-results.sarif || true
+          grype sbom:notebooks-sbom.json -o sarif --fail-on high > notebooks-results.sarif
 
       - name: Generate SBOM and scan runner environment
         run: |
           syft packages dir:.pixi/envs/runner -o json > runner-sbom.json
-          grype sbom:runner-sbom.json -o sarif --fail-on high > runner-results.sarif || true
+          grype sbom:runner-sbom.json -o sarif --fail-on high > runner-results.sarif
 
       - name: Upload notebooks scan results
         uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
