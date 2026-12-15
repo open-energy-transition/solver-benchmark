@@ -1,0 +1,60 @@
+# Updates the pixi lock file every week and opens a pull request with a summary
+# of the changes. It updates all the root environments (runner, benchmarks, dev
+# and notebooks); the solver environments in runner/envs/ have their own lock
+# files and are not touched.
+#
+# The pull request is opened with GITHUB_TOKEN, so its CI and CodeQL runs wait
+# until a maintainer selects "Approve workflows to run" on it.
+
+name: Pixi Dependency Updates
+
+on:
+  schedule:
+    # Mondays at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update-lockfile:
+    name: Update pixi lockfile
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pixi
+        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+        with:
+          run-install: false
+
+      - name: Update dependencies and summarize the changes
+        # The summary goes outside the checkout, so that it is not committed.
+        run: |
+          pixi update --no-install --json > "${RUNNER_TEMP}/diff.json"
+          {
+            echo "CI and CodeQL start once a maintainer selects **Approve workflows to run** below."
+            echo
+            pixi exec pixi-diff-to-markdown < "${RUNNER_TEMP}/diff.json"
+          } > "${RUNNER_TEMP}/body.md"
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: pixi-update
+          delete-branch: true
+          add-paths: pixi.lock
+          commit-message: "Dependencies: update the pixi lock file"
+          title: "Dependencies: update the pixi lock file"
+          body-path: ${{ runner.temp }}/body.md
+          labels: dependencies
