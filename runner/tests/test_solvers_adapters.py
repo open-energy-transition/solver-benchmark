@@ -50,6 +50,7 @@ class TestNativeModelIntegerValues:
     """Each adapter reads integer variables' values off its native model."""
 
     def test_highs(self, monkeypatch):
+        """Read integer values from a feasible HiGHS solution."""
         highs = importlib.import_module("runner.utils.solvers.highs")
         fake_highspy = MagicMock()
         fake_highspy.HighsVarType.kInteger = "integer"
@@ -58,17 +59,78 @@ class TestNativeModelIntegerValues:
         model.getSolution.return_value = SimpleNamespace(
             value_valid=True, col_value=[1.4, 2.0, 3.9]
         )
+        model.getInfo.return_value = SimpleNamespace(
+            primal_solution_status=(
+                fake_highspy.SolutionStatus.kSolutionStatusFeasible
+            ),
+        )
         model.getLp.return_value = SimpleNamespace(
             col_names_=["x", "y", "z"],
             integrality_=["integer", "integer", "continuous"],
         )
         assert highs.integer_values(model, _P, _S) == {"x": 1.4, "y": 2.0}
 
-    def test_highs_without_a_solution(self):
+    @pytest.mark.parametrize(
+        ("value_valid", "primal_status", "expected"),
+        [
+            (True, 2, True),
+            (True, 1, False),
+            (True, 0, False),
+            (False, 2, False),
+            (False, 0, False),
+        ],
+    )
+    def test_highs_primal_feasibility(
+        self, monkeypatch, value_valid, primal_status, expected
+    ):
+        """Require both available primal values and a feasible status."""
         highs = importlib.import_module("runner.utils.solvers.highs")
+        fake_highspy = MagicMock()
+        fake_highspy.SolutionStatus.kSolutionStatusFeasible = 2
+        monkeypatch.setattr(highs, "_highspy", fake_highspy)
+
         model = MagicMock()
-        model.getSolution.return_value = SimpleNamespace(value_valid=False)
+        model.getSolution.return_value = SimpleNamespace(value_valid=value_valid)
+        model.getInfo.return_value = SimpleNamespace(
+            primal_solution_status=primal_status
+        )
+
+        assert highs.has_feasible_solution(model) == expected
+
+    @pytest.mark.parametrize(
+        ("value_valid", "primal_status"),
+        [(False, 2), (True, 1), (True, 0)],
+    )
+    def test_highs_without_a_solution(self, monkeypatch, value_valid, primal_status):
+        """Do not extract integer values from an unavailable or infeasible solution."""
+        highs = importlib.import_module("runner.utils.solvers.highs")
+        fake_highspy = MagicMock()
+        fake_highspy.SolutionStatus.kSolutionStatusFeasible = 2
+        monkeypatch.setattr(highs, "_highspy", fake_highspy)
+
+        model = MagicMock()
+        model.getSolution.return_value = SimpleNamespace(value_valid=value_valid)
+        model.getInfo.return_value = SimpleNamespace(
+            primal_solution_status=primal_status
+        )
+
         assert highs.integer_values(model, _P, _S) is None
+
+    def test_highs_lp_has_no_integer_values(self, monkeypatch):
+        """Return an empty dictionary for a feasible continuous problem."""
+        highs = importlib.import_module("runner.utils.solvers.highs")
+        fake_highspy = MagicMock()
+        fake_highspy.SolutionStatus.kSolutionStatusFeasible = 2
+        monkeypatch.setattr(highs, "_highspy", fake_highspy)
+
+        model = MagicMock()
+        model.getSolution.return_value = SimpleNamespace(
+            value_valid=True, col_value=[1.0]
+        )
+        model.getInfo.return_value = SimpleNamespace(primal_solution_status=2)
+        model.getLp.return_value = SimpleNamespace(col_names_=["x"], integrality_=[])
+
+        assert highs.integer_values(model, _P, _S) == {}
 
     def test_gurobi(self):
         gurobi = importlib.import_module("runner.utils.solvers.gurobi")
