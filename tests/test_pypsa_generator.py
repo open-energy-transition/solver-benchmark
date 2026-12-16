@@ -19,9 +19,9 @@ def test_all_configurations_are_selected():
     electricity = generator.select_yaml_files("pypsa-eur-elec", GENERATOR_DIR)
     sector = generator.select_yaml_files("pypsa-eur-sec", GENERATOR_DIR)
 
-    assert len(electricity) == 12
+    assert len(electricity) == 13
     assert len(sector) == 3
-    assert len(set(electricity + sector)) == 15
+    assert len(set(electricity + sector)) == 16
 
 
 def test_configuration_options_match_names():

@@ -26,6 +26,7 @@ This folder contains benchmarks based on PyPSA-Eur. The benchmarks can be genera
   ```
   pypsa-eur-elec
   pypsa-eur-elec-dfp
+  pypsa-eur-elec-dispatch
   pypsa-eur-elec-trex_copt
   pypsa-eur-elec-trex_copt-dfp
   pypsa-eur-elec-trex_copt-uc
@@ -55,3 +56,11 @@ This folder contains benchmarks based on PyPSA-Eur. The benchmarks can be genera
 The generator uses the upstream PyPSA-Eur workflow to build the network up to `compose_network`. The `export_model.py` script then prepares the network, constructs the Linopy optimization model, and exports it without solving. No patches to PyPSA-Eur or custom Linopy versions are required.
 
 > If the PyPSA-Eur workflow fails during the retrieval of public data, please restart the workflow.
+
+## Dispatch-only benchmarks
+
+Select `--configuration pypsa-eur-elec-dispatch` with `--benchmark_name pypsa-eur-elec`
+(and `--germany` for Germany). The configuration uses the 2025 planning horizon,
+fixed existing capacities, and load shedding as a high-cost feasibility slack.
+Weather and demand profiles follow the upstream defaults. The exporter rejects
+models containing investment variables.
