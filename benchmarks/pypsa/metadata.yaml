@@ -5004,8 +5004,12 @@ problems:
     Time horizon: Single period (2050)
     Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-4-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-1h.mps.gz
@@ -5033,8 +5037,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-4-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-3h.mps.gz
@@ -5062,8 +5070,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-4-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-12h.mps.gz
@@ -5091,8 +5103,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-4-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-24h.mps.gz
@@ -5120,8 +5136,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-10-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-1h.mps.gz
@@ -5149,8 +5169,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-10-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-3h.mps.gz
@@ -5178,8 +5202,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-10-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-12h.mps.gz
@@ -5207,8 +5235,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-10-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-24h.mps.gz
@@ -5236,8 +5268,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-25-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-1h.mps.gz
@@ -5265,8 +5301,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-25-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-3h.mps.gz
@@ -5294,8 +5334,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-25-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-12h.mps.gz
@@ -5323,8 +5367,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-25-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-24h.mps.gz
@@ -5352,8 +5400,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-50-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-1h.mps.gz
@@ -5383,8 +5435,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-50-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-3h.mps.gz
@@ -5414,8 +5470,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-50-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-12h.mps.gz
@@ -5443,8 +5503,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-de-elec-dispatch-50-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-24h.mps.gz
@@ -5472,8 +5536,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-50-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-1h.mps.gz
@@ -5503,8 +5571,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-50-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-3h.mps.gz
@@ -5534,8 +5606,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-50-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-12h.mps.gz
@@ -5563,8 +5639,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-50-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-24h.mps.gz
@@ -5592,8 +5672,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-100-1h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-1h.mps.gz
@@ -5623,8 +5707,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-100-3h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-3h.mps.gz
@@ -5654,8 +5742,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-100-12h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-12h.mps.gz
@@ -5685,8 +5777,12 @@ problems:
     Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
       slack. Weather and demand profiles follow the upstream defaults.
   pypsa-eur-elec-dispatch-100-24h:
-    Short description: Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion.
+    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
+      (2025) with fixed existing capacities and no transmission expansion. Model code:
+      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
+      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
+      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
+      Benchmark rather than taken from a published study.'
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-24h.mps.gz
