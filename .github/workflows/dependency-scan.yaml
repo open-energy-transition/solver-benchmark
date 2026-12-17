@@ -1,0 +1,63 @@
+# Scans installed packages in the notebooks and runner environments for known
+# vulnerabilities using anchore/scan-action (Syft and Grype). Uploads SARIF
+# results to GitHub Code Scanning for review. Runs weekly after pixi-update and
+# on workflow dispatch.
+
+name: Dependency Vulnerability Scan
+
+on:
+  schedule:
+    # Tuesdays at 12:00 UTC (one day after the pixi-update)
+    - cron: "0 12 * * 2"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  scan:
+    name: Scan dependencies
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write # to upload SARIF results
+      contents: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pixi
+        uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
+        with:
+          environments: notebooks runner
+
+      - name: Scan the notebooks environment
+        id: scan-notebooks
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          path: .pixi/envs/notebooks
+          fail-build: false
+          output-format: sarif
+
+      - name: Upload the notebooks scan results
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
+        with:
+          sarif_file: ${{ steps.scan-notebooks.outputs.sarif }}
+          category: notebooks-dependencies
+
+      - name: Scan the runner environment
+        id: scan-runner
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          path: .pixi/envs/runner
+          fail-build: false
+          output-format: sarif
+
+      - name: Upload the runner scan results
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
+        with:
+          sarif_file: ${{ steps.scan-runner.outputs.sarif }}
+          category: runner-dependencies

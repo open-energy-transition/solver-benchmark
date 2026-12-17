@@ -88,6 +88,7 @@ problems:
     Temporal resolution: 2920 time slices
     Realistic: true
     Realistic motivation: Designed for long-term energy planning and policy advice
+    Skip because: Redundant (comparable problem size to IESA-Opt-NL-10-1h)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Supply, Electric, Heating, Transport, Commercial, Residential, Industry
@@ -134,6 +135,7 @@ problems:
     Temporal resolution: 2920 time slices
     Realistic: true
     Realistic motivation: Designed for long-term energy planning and policy advice
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Sector-coupled
     Sectors: Supply, Electric, Heating, Transport, Commercial, Residential, Industry
