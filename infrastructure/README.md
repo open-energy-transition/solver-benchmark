@@ -149,6 +149,11 @@ to `false` in the configuration option, you can delete the whole infrastructure 
 tofu destroy -var-file benchmarks/sample_run/run.tfvars
 ```
 
+## Official v3 campaign monitoring
+
+See [the scheduled campaign monitor](monitor/README.md) for read-only GCP monitoring,
+email notices, a 30-VM concurrency recommendation and manual batch launches.
+
 ## Failure Notifications
 
 To get an email when a benchmark run on a VM ends in ER (error) or OOM (out of memory), set up the alert in [`alerts/`](alerts/main.tf) once per GCP project. It isn't part of a campaign, so it isn't created or destroyed with the VMs.

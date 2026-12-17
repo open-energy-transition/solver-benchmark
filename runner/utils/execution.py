@@ -77,6 +77,9 @@ def run_solver(
     solver_version: str,
     env_name: str | None = None,
     seed: int | None = None,
+    threads: int | None = None,
+    grace_seconds: int = _SOLVER_TIMEOUT_GRACE_SECONDS,
+    v3: bool = False,
 ) -> dict[str, Any]:
     """Run one solver configuration on one problem file, with resource limits.
 
@@ -105,6 +108,12 @@ def run_solver(
         If given, overrides the configuration's own fixed seed (see
         `solver.get_solver`), e.g. for running the same configuration under
         several different seeds.
+    threads : int, optional
+        Explicit thread limit for solvers that support it.
+    grace_seconds : int, optional
+        Extra watchdog time for a solver with a native time limit.
+    v3 : bool, optional
+        Use official v3 solver settings.
 
     Notes
     -----
@@ -130,9 +139,7 @@ def run_solver(
 
     solver_package = config.resolve_solver_name(solver_configuration)
     has_solver_timeout = config.get_timeout_option(solver_package) is not None
-    external_timeout = (
-        timeout + _SOLVER_TIMEOUT_GRACE_SECONDS if has_solver_timeout else timeout
-    )
+    external_timeout = timeout + grace_seconds if has_solver_timeout else timeout
 
     if _systemd_available():
         print(
@@ -188,6 +195,10 @@ def run_solver(
     )
     if seed is not None:
         command.extend(["--seed", str(seed)])
+    if threads is not None:
+        command.extend(["--threads", str(threads)])
+    if v3:
+        command.append("--v3")
 
     # Prepend (not replace) PYTHONPATH so `runner` resolves as a package --
     # see this module's docstring for why PYTHONPATH rather than `cwd`.

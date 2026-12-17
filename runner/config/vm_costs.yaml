@@ -7,6 +7,7 @@ checked_on: 2026-11-04
 
 machine_types:
   c4-standard-2: 0.0969
+  c4-standard-4: 0.1977 # On-demand estimate for us-central1 (2026-12-17)
   c4-highmem-16: 1.0427
 
 # The 50 GB boot disk of each VM

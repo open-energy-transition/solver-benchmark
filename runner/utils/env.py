@@ -80,6 +80,7 @@ def get_registered_solver_versions(
 
 def ensure_solver_envs_installed(
     registered_versions: dict[str, dict[str, str | None]],
+    strict: bool = False,
 ) -> None:
     """Install any envs named in `registered_versions` that aren't ready yet.
 
@@ -99,6 +100,8 @@ def ensure_solver_envs_installed(
     ----------
     registered_versions : dict[str, dict[str, str | None]]
         As returned by `get_registered_solver_versions`.
+    strict : bool, optional
+        Raise if any required environment cannot be installed.
 
     Raises
     ------
@@ -126,6 +129,11 @@ def ensure_solver_envs_installed(
             )
         else:
             installed.add(env_name)
+
+    if strict and env_names - installed:
+        raise ValueError(
+            f"Missing solver environments: {', '.join(sorted(env_names - installed))}"
+        )
 
     check_solver_versions(
         {

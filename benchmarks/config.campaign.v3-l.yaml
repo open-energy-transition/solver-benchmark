@@ -1,0 +1,17 @@
+# Official v3 campaign settings. Supply --campaign and --problem for each batch.
+target: cloud
+selection:
+  size: [L]
+allocation:
+  machine_type: long
+  zone: us-central1-a
+  years: [2026]
+  num_seeds: 1
+  v3: true
+  strict_setup: true
+  quality_check: true
+  solver_configurations:
+    - highs-default
+    - scip-default
+    - gurobi-default
+    - cbc-default

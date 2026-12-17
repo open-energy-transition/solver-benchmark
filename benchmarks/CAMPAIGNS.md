@@ -146,6 +146,7 @@ By default, problems are assigned to VM profiles automatically based on their me
 | Size class | Machine profile | GCP machine type | Timeout |
 | ---------- | --------------- | ---------------- | -------- |
 | S, M | short | c4-standard-2 | 1 hour |
+| S, M (v3) | short-v3 | c4-standard-4 | 1 hour |
 | L | long | c4-highmem-16 | 24 hours |
 
 Default zone:
@@ -206,6 +207,13 @@ pixi run -e benchmarks python benchmarks/create_benchmark_campaign.py \
   --solver-configurations cbc-default highs-default \
   --years 2024 2025
 ```
+
+## Random seeds
+
+Use `--num-seeds 3` for the official S/M campaign and `--num-seeds 1`
+for L. The default is one seed. Every repetition is recorded separately
+when multiple seeds are requested. The main results CSV reports median
+runtime; the per-seed CSV preserves the runtime range and individual statuses.
 
 ## Campaign summary
 
@@ -383,3 +391,16 @@ pixi run -e benchmarks python tests/check_objectives.py --output objective_check
 ```
 
 It reads `results/benchmark_results.csv` and the problem classes in `results/metadata.yaml`, and flags the "ok" runs whose objective differs from the other solvers' by more than a relative tolerance (`--lp-tol`, default 1e-5, and `--milp-tol`, default 1e-3). Problems that only one solver solved are reported but not flagged; if two solvers disagree, both are flagged. `--fail-on-flag` makes it exit with 1 when a run is flagged. See the docstring of the script for the voting rules.
+
+## Official v3 campaign
+
+Use `config.campaign.v3-sm.yaml` for S/M and `config.campaign.v3-l.yaml`
+for L. Both enable `v3: true`, strict solver-environment setup and independent
+quality checks (LP objective tolerance 1e-6, MILP 1e-4). The v3 seed and resource
+settings do not affect ordinary runs. All seed results are preserved; the
+combined row reports the median runtime only when all seeds succeed, otherwise
+it retains a failing seed. Use `--git-ref` with the frozen remote tag, `--skip-prepare` with
+the frozen metadata, and the exact selected problems from the
+[scheduled campaign monitor](../infrastructure/monitor/README.md).
+Launch a five-VM S/M pilot, then replenish available slots up to 30 active
+VMs across all batches. Complete S/M before L.

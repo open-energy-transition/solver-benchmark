@@ -36,6 +36,8 @@ def get_solver(
     solver_configuration: str,
     seed: int | None = None,
     timeout: float | None = None,
+    threads: int | None = None,
+    v3: bool = False,
 ) -> tuple[Any, str]:
     """Build a linopy solver instance with this project's tuning options.
 
@@ -50,6 +52,12 @@ def get_solver(
         `seed_options` map for which options key holds a solver package's
         seed). Ignored (with a warning) if `solver_package` has no entry in
         `seed_options`.
+    timeout : float, optional
+        Native solver time limit in seconds.
+    threads : int, optional
+        Thread limit for HiGHS and Gurobi.
+    v3 : bool, optional
+        Use the official v3 native LP tolerances.
 
     Returns
     -------
@@ -84,6 +92,16 @@ def get_solver(
         timeout_key = config.get_timeout_option(solver_package)
         if timeout_key is not None:
             kwargs[timeout_key] = timeout
+
+    if v3:
+        for option in {
+            "highs": ("primal_feasibility_tolerance", "dual_feasibility_tolerance"),
+            "gurobi": ("FeasibilityTol", "OptimalityTol"),
+        }.get(solver_package, ()):
+            kwargs.pop(option, None)
+
+    if threads is not None and solver_package in {"highs", "gurobi"}:
+        kwargs["threads" if solver_package == "highs" else "Threads"] = threads
 
     solver_enum = SolverName(solver_package)
     solver_class = getattr(solvers, solver_enum.name)
@@ -367,6 +385,8 @@ def main(
     solver_version: str,
     seed: int | None = None,
     timeout: float | None = None,
+    threads: int | None = None,
+    v3: bool = False,
 ) -> None:
     """Run one solver on one problem file and print the resulting metrics as JSON.
 
@@ -383,11 +403,17 @@ def main(
     seed : int, optional
         If given, overrides the configuration's own fixed seed (see
         `get_solver`).
+    timeout : float, optional
+        Native solver time limit in seconds.
+    threads : int, optional
+        Thread limit for HiGHS and Gurobi.
+    v3 : bool, optional
+        Use the official v3 native LP tolerances.
     """
     problem_file = Path(input_file)
 
     solver, solver_package = get_solver(
-        solver_configuration, seed=seed, timeout=timeout
+        solver_configuration, seed=seed, timeout=timeout, threads=threads, v3=v3
     )
     if solver_package == "highs":
         # highspy 1.5 and 1.6 lack statuses required by released Linopy.
@@ -542,10 +568,20 @@ if __name__ == "__main__":
         cli_timeout = float(argv[timeout_index + 1])
         del argv[timeout_index : timeout_index + 2]
 
+    cli_v3 = "--v3" in argv
+    if cli_v3:
+        argv.remove("--v3")
+
+    cli_threads = None
+    if "--threads" in argv:
+        threads_index = argv.index("--threads")
+        cli_threads = int(argv[threads_index + 1])
+        del argv[threads_index : threads_index + 2]
+
     if len(argv) != 3:
         print(
             "Usage: python -m runner.utils.solver <solver_configuration> "
-            "<input_file> <solver_version> [--seed N] [--timeout SECONDS]"
+            "<input_file> <solver_version> [--seed N] [--timeout SECONDS] [--threads N] [--v3]"
         )
         sys.exit(1)
 
@@ -555,4 +591,6 @@ if __name__ == "__main__":
         argv[2],
         seed=cli_seed,
         timeout=cli_timeout,
+        threads=cli_threads,
+        v3=cli_v3,
     )

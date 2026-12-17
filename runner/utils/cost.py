@@ -403,9 +403,10 @@ def estimate_campaign_cost(
                         version["version"],
                         timeout_seconds,
                     )
-                    runs_with_history += from_history
-                    expected_run_hours.append(hours)
-                    worst_run_hours.append(timeout_seconds / 3600)
+                    num_seeds = vm_yaml.get("num_seeds", 1)
+                    runs_with_history += from_history * num_seeds
+                    expected_run_hours.extend([hours] * num_seeds)
+                    worst_run_hours.extend([timeout_seconds / 3600] * num_seeds)
 
         expected_hours, worst_hours = (
             vm_costs["setup_hours_per_vm"]
