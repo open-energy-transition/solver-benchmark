@@ -114,6 +114,9 @@ allocation:
   # L   -> 24 hours
   timeout_hours: null
 
+  # Number of random seeds per solver version.
+  num_seeds: 1
+
   # Solver environment years to benchmark.
   #
   # Accepted values:

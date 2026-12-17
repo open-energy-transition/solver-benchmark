@@ -127,24 +127,26 @@ def _mean_and_stddev(values: list[Any]) -> tuple[float | None, float | None]:
     return statistics.mean(numeric), statistics.stdev(numeric)
 
 
-def _combine_seed_metrics(last_seed_metrics: dict[str, Any]) -> dict[str, Any]:
-    """Build the one `benchmark_results.csv` row for a multi-seed run.
+def _combine_seed_metrics(
+    seed_metrics: list[dict[str, Any]], v3: bool = False
+) -> dict[str, Any]:
+    """Build a combined row, retaining a real seed's artifact identity.
 
-    Runtime and memory are the means across seeds. Everything else --
-    status, termination condition, objective, gaps, and the seed itself --
-    is the last seed's. Since the seed loop stops at the first seed that
-    isn't "ok", the combined status is "ok" only if every seed was, and
-    otherwise that failing seed's status. Keeping the last seed's `seed`
-    also keeps the website's log/solution links pointing at real files.
-
-    Parameters
-    ----------
-    last_seed_metrics : dict[str, Any]
-        The last seed's metrics, with `runtime_mean` and `memory_mean` set.
+    In v3, report median runtime only when every seed succeeded. Otherwise
+    retain a failing run's metrics and status; the per-seed CSV is authoritative.
+    Ordinary runs retain the existing mean aggregation and last seed status.
     """
-    combined = dict(last_seed_metrics)
-    combined["runtime"] = last_seed_metrics["runtime_mean"]
-    combined["memory"] = last_seed_metrics["memory_mean"]
+    combined = dict(seed_metrics[-1])
+    if v3:
+        failed = next((m for m in seed_metrics if m["status"] != "ok"), None)
+        if failed is not None:
+            return dict(failed)
+        median = statistics.median(m["runtime"] for m in seed_metrics)
+        combined = dict(min(seed_metrics, key=lambda m: abs(m["runtime"] - median)))
+        combined["runtime"] = median
+    else:
+        combined["runtime"] = _mean_and_stddev([m["runtime"] for m in seed_metrics])[0]
+    combined["memory"] = _mean_and_stddev([m["memory"] for m in seed_metrics])[0]
     return combined
 
 
@@ -193,6 +195,7 @@ def run_benchmark(
     reference_interval: int = 0,  # Default: disabled
     append: bool = False,
     run_id: str | None = None,
+    v3: bool = False,
 ) -> dict[tuple[str, str, str, str], dict[str, Any]]:
     """Run a list of solver configurations and years against a set of problems.
 
@@ -216,14 +219,10 @@ def run_benchmark(
         Number of seeds to try per (problem, solver configuration) pair;
         must be at least 1.
         When greater than 1, each repetition overrides the configuration's
-        own fixed seed with 1, 2, 3, ... (see `execution.run_solver`'s
-        `seed` parameter) -- starting at 1, not 0, since CBC's own seed
-        option treats 0 as "use the time of day" rather than an actual
-        fixed seed -- so repeated runs sample the solver's actual
-        sensitivity to its seed rather than just re-measuring one
-        deterministic solve. A timeout, error or out-of-memory on one
-        repetition skips the rest. When greater than 1, each repetition's
-        row goes to `benchmark_results_seeds.csv` instead, and
+        own fixed seed with consecutive seeds starting at 1, or at the
+        configured seed in v3 (0 for most solvers, 1 for CBC). Outside v3,
+        a failed repetition skips subsequent seeds. Each repetition is saved
+        to `benchmark_results_seeds.csv` when num_seeds > 1, and
         `benchmark_results.csv` gets one combined row per pair (see
         `_combine_seed_metrics`), so it keeps one row per problem, solver
         configuration and version. When 1, no seed override is passed (the
@@ -240,6 +239,8 @@ def run_benchmark(
     run_id : str, optional
         Identifier shared by every row from this run. Auto-generated from
         the current time and hostname if not given.
+    v3 : bool, optional
+        Apply official v3 thread limits, grace periods and seed aggregation.
 
     Returns
     -------
@@ -376,19 +377,24 @@ def run_benchmark(
                 metrics: dict[str, Any] = {}
                 runtimes = []
                 memory_usages = []
+                seed_metrics = []
                 timestamp = ""
                 first_timestamp = ""
 
-                # Seeds start at 1, not 0: CBC's own seed option (randomCbcSeed)
-                # treats 0 as a sentinel meaning "use the time of day" instead of
-                # an actual fixed seed (see solver_configurations.yaml's own
-                # comment on cbc-default), which would make that repetition
-                # silently non-deterministic. No other solver here gives 0 any
-                # special meaning, so starting at 1 is safe for all of them.
+                # CBC's configured seed is 1 because zero uses the time of day.
+                first_seed = (
+                    (config.get_configured_seed(solver_configuration) or 0) if v3 else 1
+                )
+                resource_options = {}
+                if v3:
+                    large = problem["size_category"] == "L"
+                    resource_options = {
+                        "threads": 8 if large else 2,
+                        "grace_seconds": 300 if large else 60,
+                        "v3": True,
+                    }
                 for seed_index in range(1, num_seeds + 1):
-                    # Vary the seed across repetitions so they sample the
-                    # solver's actual sensitivity to it.
-                    seed = seed_index if num_seeds > 1 else None
+                    seed = first_seed + seed_index - 1 if num_seeds > 1 else None
 
                     print(
                         f"Running solver {solver_configuration} (version {solver_version}) "
@@ -404,6 +410,14 @@ def run_benchmark(
                     )
                     first_timestamp = first_timestamp or timestamp
 
+                    print(
+                        f"BENCHMARK_START run_id={run_id} host={hostname} "
+                        f"problem={problem['problem_id']} solver={solver_configuration} "
+                        f"version={solver_version} year={year} "
+                        f"seed={seed if seed is not None else config.get_configured_seed(solver_configuration)} "
+                        f"timeout={timeout}",
+                        flush=True,
+                    )
                     metrics = run_solver(
                         problem["path"],
                         solver_configuration,
@@ -411,6 +425,7 @@ def run_benchmark(
                         solver_version,
                         env_name=env_name,
                         seed=seed,
+                        **resource_options,
                     )
 
                     # NOTE: results.csv_record expects the kwarg "solver" (its CSV
@@ -429,6 +444,7 @@ def run_benchmark(
 
                     runtimes.append(metrics["runtime"])
                     memory_usages.append(metrics["memory"])
+                    seed_metrics.append(dict(metrics))
 
                     # Write each result immediately after the measurement
                     write_csv_row(
@@ -440,12 +456,39 @@ def run_benchmark(
                         **environment_metadata,
                     )
 
-                    # If the solver errors, times out, or runs out of memory,
-                    # don't try further seeds: memory use in particular barely
-                    # depends on the seed, so later seeds would fail the same way.
-                    if metrics["status"] in {"ER", "TO", "OOM"}:
+                    print(
+                        f"BENCHMARK_RESULT run_id={run_id} host={hostname} "
+                        f"problem={problem['problem_id']} solver={solver_configuration} "
+                        f"version={solver_version} year={year} seed={metrics['seed']} "
+                        f"status={metrics['status']} runtime={metrics['runtime']} "
+                        f"reported_runtime={metrics.get('reported_runtime')} "
+                        f"memory={metrics['memory']} objective={metrics.get('objective')} "
+                        f"mip_gap={metrics.get('mip_gap')}",
+                        flush=True,
+                    )
+
+                    if metrics["status"] in alerts.ALERT_STATUSES:
+                        alerts.print_alert(
+                            metrics["status"],
+                            problem=problem["problem_id"],
+                            solver=solver_configuration,
+                            version=solver_version,
+                            year=year,
+                            run_id=run_id,
+                            host=hostname,
+                            **({"seed": metrics["seed"]} if v3 else {}),
+                        )
+
+                    if not v3 and metrics["status"] in {"ER", "TO", "OOM"}:
                         break
 
+                combined = (
+                    _combine_seed_metrics(seed_metrics, v3=v3)
+                    if num_seeds > 1
+                    else metrics
+                )
+                if v3:
+                    metrics = combined
                 metrics["runtime_mean"], metrics["runtime_stddev"] = _mean_and_stddev(
                     runtimes
                 )
@@ -457,27 +500,17 @@ def run_benchmark(
                     write_csv_row(
                         results_csv,
                         problem["problem_id"],
-                        _combine_seed_metrics(metrics),
+                        combined,
                         run_id,
                         first_timestamp,
                         **environment_metadata,
                     )
 
                 # Write mean and standard deviation to CSV
-                # NOTE: this uses the last iteration's values for status, condition, etc
+                # The combined row and summary use the same representative seed.
                 write_csv_summary_row(
                     mean_stddev_csv, problem["problem_id"], metrics, run_id, timestamp
                 )
-                if metrics["status"] in alerts.ALERT_STATUSES:
-                    alerts.print_alert(
-                        metrics["status"],
-                        problem=problem["problem_id"],
-                        solver=solver_configuration,
-                        version=solver_version,
-                        year=year,
-                        run_id=run_id,
-                        host=hostname,
-                    )
 
                 run_results[
                     (problem["problem_id"], solver_configuration, solver_version, year)
@@ -495,6 +528,7 @@ def run_benchmark(
                     solver=solver_configuration,
                     year=year,
                     run_id=run_id,
+                    **({"version": solver_version} if v3 else {}),
                     host=hostname,
                 )
                 failed_runs.append(run_name)

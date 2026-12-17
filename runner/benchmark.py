@@ -49,6 +49,7 @@ def _prepare_year(
     problems_yaml_path: Path,
     solver_configurations: list[str],
     year: str,
+    strict_setup: bool = False,
 ) -> bool:
     """Install the envs a year's runs need, returning whether it has any runs.
 
@@ -83,7 +84,8 @@ def _prepare_year(
         {
             configuration: registered_versions[configuration]
             for configuration in eligible_configurations
-        }
+        },
+        strict=strict_setup,
     )
     return True
 
@@ -122,7 +124,7 @@ def run(
         min=1,
         help="Number of seeds to try per (problem, solver configuration) "
         "pair. When greater than 1, each repetition uses a different seed "
-        "(1, 2, 3, ...) instead of the configuration's own fixed seed, to "
+        "(1, 2, 3, ...; for v3, starting from the configured seed), to "
         "gauge the solver's sensitivity to it (see "
         "`runner/config/solvers.yaml`'s `seed_options`). Default: 1 (the "
         "configuration's own fixed seed, no repetition).",
@@ -132,6 +134,14 @@ def run(
         "--ref-bench-interval",
         "-r",
         help="Run a reference benchmark at most once every N seconds. 0 disables it.",
+    ),
+    v3: bool = typer.Option(
+        False, "--v3", help="Use the official v3 resource and seed settings."
+    ),
+    strict_setup: bool = typer.Option(
+        False,
+        "--strict-setup",
+        help="Abort before solving if any required solver environment fails setup.",
     ),
     run_id: str = typer.Option(
         None,
@@ -195,14 +205,22 @@ def run(
         # A year that can't be set up, e.g. because its envs fail to install,
         # alerts and is skipped, so the other years still run
         try:
-            if _prepare_year(problems_yaml_path, resolved_solver_configurations, year):
+            if _prepare_year(
+                problems_yaml_path, resolved_solver_configurations, year, strict_setup
+            ):
                 runnable_years.append(year)
         except Exception as e:
             print(f"ERROR preparing the benchmark for year {year}: {e}")
             alerts.print_alert(
-                "ER", year=year, run_id=resolved_run_id, host=gethostname()
+                "ER",
+                stage="setup",
+                year=year,
+                run_id=resolved_run_id,
+                host=gethostname(),
             )
             failed = True
+            if strict_setup:
+                raise typer.Exit(code=1) from e
 
     if runnable_years:
         print(f"Running the benchmark for year(s) {', '.join(runnable_years)}...")
@@ -215,6 +233,7 @@ def run(
                 reference_interval=ref_bench_interval,
                 append=append,
                 run_id=resolved_run_id,
+                v3=v3,
             )
         except Exception as e:
             print(f"ERROR running the benchmark: {e}")

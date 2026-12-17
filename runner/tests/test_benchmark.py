@@ -332,7 +332,7 @@ class TestBenchmarkCli:
             if line.startswith("BENCHMARK_ALERT")
         ]
         assert len(alerts) == 1
-        assert alerts[0].startswith("BENCHMARK_ALERT status=ER year=2024")
+        assert alerts[0].startswith("BENCHMARK_ALERT status=ER stage=setup year=2024")
         results = pd.read_csv(tmp_path / "results" / "benchmark_results.csv")
         assert list(results["Solver Release Year"]) == [2025]
 

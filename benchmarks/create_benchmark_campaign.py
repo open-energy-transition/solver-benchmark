@@ -38,6 +38,10 @@ MACHINE_PROFILES = {
         "machine_type": "c4-standard-2",
         "timeout_seconds": 60 * 60,
     },
+    "short-v3": {
+        "machine_type": "c4-standard-4",
+        "timeout_seconds": 60 * 60,
+    },
     "long": {
         "machine_type": "c4-highmem-16",
         "timeout_seconds": 24 * 60 * 60,
@@ -543,7 +547,8 @@ def build_parser(defaults: dict | None = None) -> argparse.ArgumentParser:
         default=argparse.SUPPRESS,
         help=(
             "Override the automatic machine profile selection. "
-            "Use 'short' for c4-standard-2 with 1h timeout, or "
+            "Use 'short' for c4-standard-2 or 'short-v3' for c4-standard-4 "
+            "with 1h timeout, or "
             "'long' for c4-highmem-16 with 24h timeout. "
             "If omitted, S/M problems use short and L problems use long."
         ),
@@ -561,6 +566,12 @@ def build_parser(defaults: dict | None = None) -> argparse.ArgumentParser:
             "Override solver timeout in hours for all generated VMs. "
             "If omitted, S/M problems use 1h and L problems use 24h."
         ),
+    )
+    allocation.add_argument(
+        "--num-seeds",
+        type=int,
+        default=argparse.SUPPRESS,
+        help="Number of random seeds per solver version (default: 1).",
     )
     allocation.add_argument(
         "--years",
@@ -583,6 +594,11 @@ def build_parser(defaults: dict | None = None) -> argparse.ArgumentParser:
         default=argparse.SUPPRESS,
         action="store_true",
         help="Overwrite an existing campaign directory if it already exists.",
+    )
+    parser.add_argument(
+        "--git-ref",
+        default=argparse.SUPPRESS,
+        help="Remote branch or tag to run on the VMs (default: current branch).",
     )
     parser.add_argument(
         "--vm-prefix",
@@ -701,6 +717,10 @@ def flatten_config(config: dict) -> dict:
         "machine_type",
         "zone",
         "timeout_hours",
+        "num_seeds",
+        "strict_setup",
+        "quality_check",
+        "v3",
         "years",
         "solver_configurations",
     ]
@@ -754,6 +774,10 @@ def merge_cli_with_defaults(
         "machine_type": None,
         "zone": "us-central1-a",
         "timeout_hours": None,
+        "num_seeds": 1,
+        "strict_setup": False,
+        "quality_check": False,
+        "v3": False,
         "years": [2025],
         "solver_configurations": [
             "gurobi-default",
@@ -764,6 +788,7 @@ def merge_cli_with_defaults(
         ],
         "force": False,
         "vm_prefix": None,
+        "git_ref": None,
         "skip_prepare": False,
         "yes": False,
         "configfile": None,
@@ -860,6 +885,7 @@ def write_campaign_summary_csv(
             "URL": rows.get("URL"),
             "Solvers": " ".join(args.solver_configurations),
             "Years": " ".join(map(str, args.years)),
+            "Num seeds": args.num_seeds,
             "Num VMs": (
                 args.num_vms
                 if args.target == "cloud" and args.num_vms is not None
@@ -988,6 +1014,10 @@ def create_local_campaign(
             for solver in args.solver_configurations
             for part in ("--solver-configurations", solver)
         ],
+        "--num-seeds",
+        str(args.num_seeds),
+        *(["--strict-setup"] if args.strict_setup else []),
+        *(["--v3"] if args.v3 else []),
         "--run-id",
         run_id,
     ]
@@ -1058,6 +1088,9 @@ def main() -> None:
     if not args.campaign:
         parser.error("--campaign is required unless provided in --configfile")
 
+    if args.num_seeds < 1:
+        parser.error("--num-seeds must be at least 1")
+
     campaign_slug = slugify_campaign_name(args.campaign)
     run_id = f"{datetime.now(UTC):%Y%m%d}-{campaign_slug}"
     vm_prefix = args.vm_prefix or f"benchmark-instance-{campaign_slug}"
@@ -1106,6 +1139,15 @@ def main() -> None:
             solver=" ".join(args.solver_configurations),
         )
 
+        for vm_yaml in vm_yamls:
+            vm_yaml["num_seeds"] = args.num_seeds
+            if args.strict_setup:
+                vm_yaml["strict_setup"] = True
+            if args.quality_check:
+                vm_yaml["quality_check"] = True
+            if args.v3:
+                vm_yaml["v3"] = True
+
         from runner.utils.campaign import (  # pylint: disable=import-outside-toplevel
             current_git_branch,
             print_validation,
@@ -1126,7 +1168,7 @@ def main() -> None:
             return
 
         # The VMs run the checked-out branch, or main if HEAD is detached
-        git_ref = current_git_branch(REPO_ROOT) or "main"
+        git_ref = args.git_ref or current_git_branch(REPO_ROOT) or "main"
 
         # create_benchmark_campaign uses relative paths like ../infrastructure.
         # Run it from runner/ to preserve the existing path convention.

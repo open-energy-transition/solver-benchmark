@@ -77,6 +77,9 @@ solvers:
     "13.0.0":
       year: 2025
       env: benchmark-gurobi-2025
+    "14.0.0":
+      year: 2026
+      env: benchmark-gurobi-2026
 
   cbc:
     "2.10.11":
@@ -85,6 +88,9 @@ solvers:
     "2.10.12":
       year: 2024
       env: benchmark-cbc-2024
+    "2.10.13":
+      year: 2026
+      env: benchmark-cbc-2026
 
   cplex:
     "22.1.2.0":

@@ -1,0 +1,12 @@
+[workspace]
+name = "benchmark-gurobi-2026"
+channels = ["conda-forge", "https://conda.anaconda.org/gurobi"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = ">=3.12"
+pip = "*"
+psutil = ">=5.9"
+requests = ">=2.32"
+linopy = ">=0.10.1"
+gurobi = "==14.0.0"
