@@ -59,8 +59,4 @@ The generator uses the upstream PyPSA-Eur workflow to build the network up to `c
 
 ## Dispatch-only benchmarks
 
-Select `--configuration pypsa-eur-elec-dispatch` with `--benchmark_name pypsa-eur-elec`
-(and `--germany` for Germany). The configuration uses the 2025 planning horizon,
-fixed existing capacities, and load shedding as a high-cost feasibility slack.
-Weather and demand profiles follow the upstream defaults. The exporter rejects
-models containing investment variables.
+Select `--configuration pypsa-eur-elec-dispatch` with `--benchmark_name pypsa-eur-elec` (and `--germany` for Germany). The configuration uses the 2025 planning horizon, fixed existing capacities, and load shedding as a high-cost feasibility slack. Weather and demand profiles follow the upstream defaults. The exporter rejects models containing investment variables.

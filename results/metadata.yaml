@@ -8422,12 +8422,8 @@ problems:
     Time horizon: Single period (2050)
     Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-4-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-1h.mps.gz
@@ -8442,25 +8438,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 4 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-4-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-3h.mps.gz
@@ -8475,25 +8463,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 4 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-4-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-12h.mps.gz
@@ -8508,25 +8488,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 4 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-4-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-24h.mps.gz
@@ -8541,25 +8513,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 4 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-10-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-1h.mps.gz
@@ -8574,25 +8538,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 10 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-10-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-3h.mps.gz
@@ -8607,25 +8563,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 10 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-10-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-12h.mps.gz
@@ -8640,25 +8588,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 10 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-10-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-24h.mps.gz
@@ -8673,25 +8613,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 10 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-25-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-1h.mps.gz
@@ -8706,25 +8638,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 25 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-25-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-3h.mps.gz
@@ -8739,25 +8663,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 25 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-25-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-12h.mps.gz
@@ -8772,25 +8688,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 25 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-25-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-25-24h.mps.gz
@@ -8805,25 +8713,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 25 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-50-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-1h.mps.gz
@@ -8838,27 +8738,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-50-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-3h.mps.gz
@@ -8873,27 +8765,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-50-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-12h.mps.gz
@@ -8908,25 +8792,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-de-elec-dispatch-50-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Germany
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-24h.mps.gz
@@ -8941,25 +8817,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Germany
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-50-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-1h.mps.gz
@@ -8974,27 +8842,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-50-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-3h.mps.gz
@@ -9009,27 +8869,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-50-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-12h.mps.gz
@@ -9044,25 +8896,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-50-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-24h.mps.gz
@@ -9077,25 +8921,17 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 50 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-100-1h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-1h.mps.gz
@@ -9110,27 +8946,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 100 nodes
-    Temporal interval: '2025'
     Temporal resolution: 1 hour
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-100-3h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-3h.mps.gz
@@ -9145,27 +8973,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 100 nodes
-    Temporal interval: '2025'
     Temporal resolution: 3 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-100-12h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-12h.mps.gz
@@ -9180,27 +9000,19 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 100 nodes
-    Temporal interval: '2025'
     Temporal resolution: 12 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: true
-    Realistic motivation: Detailed spatial and temporal representation of existing
-      electricity-system infrastructure and dispatch.
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   pypsa-eur-elec-dispatch-100-24h:
-    Short description: 'Power-sector PyPSA-Eur dispatch-only optimization for Europe
-      (2025) with fixed existing capacities and no transmission expansion. Model code:
-      https://github.com/PyPSA/pypsa-eur/tree/84b13ce998225bd282837fedcb69c3faf81510b5;
-      model description: https://doi.org/10.1016/j.esr.2018.08.012; data sources:
-      https://pypsa-eur.readthedocs.io/en/latest/data_sources/; generated for Solver
-      Benchmark rather than taken from a published study.'
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
     URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-24h.mps.gz
@@ -9215,18 +9027,14 @@ problems:
     MILP features: []
     Modelling framework: PyPSA
     Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
-    Geographic scope: Europe
     Spatial resolution: 100 nodes
-    Temporal interval: '2025'
     Temporal resolution: 24 hours
-    Optimization periods: 1
-    Energy carriers:
-    - Electricity
-    Storage and networks:
-    - Power Grid
     Realistic: false
-    Notes: Operational dispatch only; load shedding is enabled as a high-cost feasibility
-      slack. Weather and demand profiles follow the upstream defaults.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
   ReEDS-USA-CapacityExpansion-132-416ts:
     Short description: 132-zone representation of contiguous USA with 416 time slices
       in 2050 (last solve year of sequential solve with 10 stages). Currently enacted
