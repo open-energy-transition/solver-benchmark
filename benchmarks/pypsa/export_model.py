@@ -6,13 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
-import pypsa
 import yaml
-from scripts.solve_network import (
-    collect_kwargs,
-    create_optimization_model,
-    prepare_network,
-)
 
 logger = logging.getLogger(__name__)
 
@@ -49,12 +43,27 @@ def get_custom_functionality(config: dict) -> str | None:
     return str(path)
 
 
+def validate_dispatch_model(model) -> None:
+    """Reject operational models containing nominal capacity investment variables."""
+    investment_variables = sorted(
+        name
+        for name in model.variables
+        if name.endswith(("-p_nom", "-s_nom", "-e_nom", "-n_mod"))
+    )
+    if investment_variables:
+        raise ValueError(
+            "Dispatch-only model contains investment variables: "
+            + ", ".join(investment_variables)
+        )
+
+
 def export_model(
     network_path: Path,
     config_path: Path,
     problem_path: Path,
     prepared_network_path: Path,
     horizon: str,
+    dispatch_only: bool = False,
 ) -> None:
     """
     Prepare the network, construct its optimization model, and export it.
@@ -71,7 +80,16 @@ def export_model(
         Destination for the prepared network in NetCDF format.
     horizon : str
         Planning horizon used to construct the optimization model.
+    dispatch_only : bool, optional
+        Reject models containing investment variables.
     """
+    import pypsa
+    from scripts.solve_network import (
+        collect_kwargs,
+        create_optimization_model,
+        prepare_network,
+    )
+
     with config_path.open() as file:
         config = yaml.safe_load(file)
 
@@ -132,6 +150,9 @@ def export_model(
         snakemake=context,
     )
 
+    if dispatch_only:
+        validate_dispatch_model(network.model)
+
     problem_path.parent.mkdir(parents=True, exist_ok=True)
 
     logger.info("Exporting optimization problem: %s", problem_path)
@@ -156,6 +177,7 @@ def main() -> None:
     parser.add_argument("--problem", type=Path, required=True)
     parser.add_argument("--prepared-network", type=Path, required=True)
     parser.add_argument("--horizon", default="2050")
+    parser.add_argument("--dispatch-only", action="store_true")
 
     args = parser.parse_args()
 
@@ -170,6 +192,7 @@ def main() -> None:
         problem_path=args.problem,
         prepared_network_path=args.prepared_network,
         horizon=args.horizon,
+        dispatch_only=args.dispatch_only,
     )
 
 
