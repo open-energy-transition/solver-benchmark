@@ -22,6 +22,18 @@ campaign: test-pypsa
 # In local mode, VM-specific settings such as num_vms, machine_type and zone are ignored.
 target: local
 
+# Email addresses to notify when a run of a cloud campaign ends in ER or OOM.
+# No notifications if empty.
+notify: []
+
+# Where to send the notifications: email (the addresses in notify), discord
+# (the webhook in the TF_VAR_discord_webhook_url environment variable of
+# `tofu apply`, never in this file) or both. Email if notify is not empty.
+# notify_via: both
+
+# ID of the Discord thread to post to, instead of the webhook's channel.
+# discord_thread_id: thread_id_value
+
 selection:
   # Problem selection mode.
   #
