@@ -60,6 +60,9 @@ Set the variables in a `run.tfvars` file, such as [`benchmarks/sample_run/run.tf
 | `run_id` | Identifier of the campaign, shared by all its VMs: letters, digits, `.`, `_` and `-` | `<YYYYMMDD_hhmmss>_batch`, at `tofu apply` |
 | `git_ref` | Branch or tag of this repository that the VMs run | `main` |
 | `notification_emails` | Email addresses to notify when a run ends in ER or OOM | none |
+| `notify_discord` | Also post the runs that end in ER or OOM to a Discord webhook | `false` |
+| `discord_webhook_url` | The webhook URL, a secret: set `TF_VAR_discord_webhook_url`, never a file | none |
+| `discord_thread_id` | ID of the Discord thread to post to, instead of the webhook's channel | none |
 | `reference_benchmark_interval` | Seconds between two reference benchmarks; 0 turns them off | `3600` |
 | `enable_gcs_upload` | Upload the results and logs to Cloud Storage | `true` |
 | `gcs_bucket_name` | Bucket of the results and logs | `solver-benchmarks` |
@@ -114,6 +117,16 @@ To get an email when a run of a campaign ends in ER (error) or OOM (out of memor
 - a log-based alert policy that matches the `BENCHMARK_ALERT` lines of the campaign's run ID. The runner prints one for each such run, naming the problem, solver configuration, year and VM, and the VMs send their output to Cloud Logging. The policy sends at most one email every 5 minutes, however many runs fail.
 
 Whoever runs `tofu apply` needs permission to create alert policies and notification channels in the project, e.g. the Monitoring Editor role.
+
+### Discord
+
+With `notify_discord = true` (the generator's `--notify-via discord` or `both`), each VM also posts its `BENCHMARK_ALERT` lines to a Discord webhook, with no rate limit of its own. Cloud Monitoring cannot do this itself, because its webhook payload is not in the format Discord expects. Export the webhook URL, `https://discord.com/api/webhooks/<channel-id>/<key>`, before `tofu apply`, and give `discord_thread_id` to post to a thread (the runner adds `?thread_id=<thread-id>` to the URL):
+
+```bash
+export TF_VAR_discord_webhook_url='https://discord.com/api/webhooks/<channel-id>/<key>'
+```
+
+The URL is passed to the VMs as instance metadata, so anyone who can read the metadata of the project's VMs can read it, and OpenTofu stores it in the state file, which is not committed. Use a webhook of a channel meant for this, and delete it in Discord if it leaks. Discord alerts create nothing in Google Cloud, so a campaign with only Discord notifications has nothing to destroy.
 
 ### Clean-up
 

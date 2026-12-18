@@ -26,6 +26,14 @@ target: local
 # No notifications if empty.
 notify: []
 
+# Where to send the notifications: email (the addresses in notify), discord
+# (the webhook in the TF_VAR_discord_webhook_url environment variable of
+# `tofu apply`, never in this file) or both. Email if notify is not empty.
+# notify_via: both
+
+# ID of the Discord thread to post to, instead of the webhook's channel.
+# discord_thread_id: thread_id_value
+
 selection:
   # Problem selection mode.
   #

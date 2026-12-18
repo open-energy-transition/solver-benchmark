@@ -180,6 +180,8 @@ def create_benchmark_campaign(
     vm_yamls: list[dict],
     git_ref: str = _DEFAULT_GIT_REF,
     notification_emails: list[str] | None = None,
+    notify_discord: bool = False,
+    discord_thread_id: str | None = None,
 ) -> None:
     """Scaffold a campaign's Terraform/OpenTofu files from allocated VM YAMLs.
 
@@ -197,6 +199,12 @@ def create_benchmark_campaign(
     notification_emails : list[str], optional
         Email addresses to notify when a run of the campaign ends in ER or
         OOM (see `infrastructure/main.tf`). No alert is created if empty.
+    notify_discord : bool, optional
+        Whether the VMs post these failures to the Discord webhook that
+        ``tofu apply`` reads from ``TF_VAR_discord_webhook_url``. The webhook
+        is a secret, so it is never written to ``run.tfvars``.
+    discord_thread_id : str, optional
+        ID of the Discord thread to post to, instead of the webhook's channel.
     """
     tfvars_lines = [
         'project_id = "compute-app-427709"',
@@ -209,6 +217,10 @@ def create_benchmark_campaign(
     if notification_emails:
         emails = ", ".join(f'"{email}"' for email in notification_emails)
         tfvars_lines.append(f"notification_emails = [{emails}]")
+    if notify_discord:
+        tfvars_lines.append("notify_discord = true")
+        if discord_thread_id:
+            tfvars_lines.append(f'discord_thread_id = "{discord_thread_id}"')
     tfvars = "\n".join(tfvars_lines)
 
     # Create a campaign folder ../infrastructure/benchmarks/{batch_id}

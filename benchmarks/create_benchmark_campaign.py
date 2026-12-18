@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import getpass
+import os
 import re
 import subprocess
 import sys
@@ -35,6 +36,10 @@ LOCAL_BENCHMARKS_DIR = INFRASTRUCTURE_DIR / "local" / "benchmarks"
 
 # The same check as notification_emails in infrastructure/main.tf
 EMAIL_PATTERN = re.compile(r"[^@ ]+@[^@ ]+\.[^@ ]+")
+
+NOTIFY_CHANNELS = ("email", "discord", "both")
+
+DISCORD_WEBHOOK_ENV = "TF_VAR_discord_webhook_url"
 
 MACHINE_PROFILES = {
     "short": {
@@ -345,6 +350,7 @@ def print_campaign_summary(
     timeout_seconds: int | None,
     machine_profile: str | None,
     notification_emails: list[str] | None = None,
+    notify_discord: bool = False,
 ) -> None:
     """Print a concise summary of the generated campaign.
 
@@ -370,6 +376,8 @@ def print_campaign_summary(
         machine policy is reported instead.
     notification_emails : list[str] | None, optional
         Email addresses notified when a run ends in ER or OOM.
+    notify_discord : bool, optional
+        Whether failed runs are also posted to Discord.
     """
     campaign_dir = INFRASTRUCTURE_DIR / "benchmarks" / run_id
 
@@ -381,7 +389,10 @@ def print_campaign_summary(
     print(f"Run ID:              {run_id}")
     print(f"VM prefix:           {vm_prefix}")
     print(f"Git ref:             {git_ref}")
-    print(f"Notifications:       {', '.join(notification_emails or ['none'])}")
+    recipients = list(notification_emails or []) + (
+        ["Discord"] if notify_discord else []
+    )
+    print(f"Notifications:       {', '.join(recipients or ['none'])}")
     print(f"Years:               {', '.join(map(str, years))}")
     if machine_profile is None:
         print("Machine policy:      S/M = short, L = long")
@@ -415,7 +426,11 @@ def print_campaign_summary(
         print(f"  {campaign_dir.relative_to(REPO_ROOT)}/{vm_prefix}-{idx:02d}.yaml")
 
 
-def print_next_steps(run_id: str, notification_emails: list[str] | None = None) -> None:
+def print_next_steps(
+    run_id: str,
+    notification_emails: list[str] | None = None,
+    notify_discord: bool = False,
+) -> None:
     """Print the checklist and OpenTofu commands for launching a campaign.
 
     Parameters
@@ -425,9 +440,14 @@ def print_next_steps(run_id: str, notification_emails: list[str] | None = None) 
     notification_emails : list[str] | None, optional
         Email addresses notified of failed runs. With any, the campaign has an
         alert policy, which ``tofu destroy`` deletes once the campaign is over.
+    notify_discord : bool, optional
+        Whether failed runs are posted to Discord, which needs the webhook URL
+        in the environment of ``tofu apply``.
     """
     print("\nNext steps:")
     print("  cd infrastructure")
+    if notify_discord:
+        print(f"  export {DISCORD_WEBHOOK_ENV}=<Discord webhook URL>")
     print(
         "  tofu apply "
         f"-var-file benchmarks/{run_id}/run.tfvars "
@@ -520,6 +540,23 @@ def build_parser(defaults: dict | None = None) -> argparse.ArgumentParser:
             "Email addresses to notify when a run of a cloud campaign ends in "
             "ER or OOM."
         ),
+    )
+
+    parser.add_argument(
+        "--notify-via",
+        choices=NOTIFY_CHANNELS,
+        default=argparse.SUPPRESS,
+        help=(
+            "Where to send these notifications: email (the --notify addresses), "
+            "discord (the webhook in the TF_VAR_discord_webhook_url environment "
+            "variable of tofu apply) or both. Default: email if --notify is given."
+        ),
+    )
+    parser.add_argument(
+        "--discord-thread-id",
+        metavar="ID",
+        default=argparse.SUPPRESS,
+        help="ID of the Discord thread to post to, instead of the webhook's channel.",
     )
 
     selection = parser.add_argument_group("selection")
@@ -723,7 +760,15 @@ def flatten_config(config: dict) -> dict:
         a selector left over from an older schema, which would otherwise be
         silently ignored.
     """
-    top_level_keys = ["target", "campaign", "notify", "selection", "allocation"]
+    top_level_keys = [
+        "target",
+        "campaign",
+        "notify",
+        "notify_via",
+        "discord_thread_id",
+        "selection",
+        "allocation",
+    ]
     selection_keys = ["all", "problem", "size", "do_not_skip"]
     allocation_keys = [
         "num_vms",
@@ -747,7 +792,9 @@ def flatten_config(config: dict) -> dict:
         raise ValueError(f"Unknown campaign config key(s): {', '.join(unknown_keys)}")
 
     flat = {
-        key: config[key] for key in ["target", "campaign", "notify"] if key in config
+        key: config[key]
+        for key in ["target", "campaign", "notify", "notify_via", "discord_thread_id"]
+        if key in config
     }
     flat.update({key: selection[key] for key in selection_keys if key in selection})
     flat.update({key: allocation[key] for key in allocation_keys if key in allocation})
@@ -778,6 +825,8 @@ def merge_cli_with_defaults(
         "target": "cloud",
         "campaign": None,
         "notify": None,
+        "notify_via": None,
+        "discord_thread_id": None,
         "all": False,
         "problem": None,
         "size": None,
@@ -1095,9 +1144,28 @@ def main() -> None:
         invalid = [email for email in args.notify if not EMAIL_PATTERN.fullmatch(email)]
         if invalid:
             parser.error(f"--notify takes email addresses, not: {', '.join(invalid)}")
-        if args.target == "local":
-            print("Ignoring --notify: local campaigns send no notifications.")
-            args.notify = None
+    if args.notify_via is None:
+        args.notify_via = "email" if args.notify else None
+    if args.notify_via in ("email", "both") and not args.notify:
+        parser.error(f"--notify-via {args.notify_via} needs --notify email addresses")
+    if args.discord_thread_id is not None:
+        args.discord_thread_id = str(args.discord_thread_id)
+        if not args.discord_thread_id.isdigit():
+            parser.error("--discord-thread-id must be a number")
+        if args.notify_via not in ("discord", "both"):
+            parser.error("--discord-thread-id needs --notify-via discord or both")
+    if args.notify_via == "discord" and args.notify:
+        print("Ignoring --notify: --notify-via discord sends no emails.")
+    if args.notify_via and args.target == "local":
+        print("Ignoring the notification options: local campaigns send none.")
+        args.notify_via = None
+    notify_emails = args.notify if args.notify_via in ("email", "both") else None
+    notify_discord = args.notify_via in ("discord", "both")
+    if notify_discord and not os.environ.get(DISCORD_WEBHOOK_ENV):
+        print(
+            f"Note: set {DISCORD_WEBHOOK_ENV} to the Discord webhook URL "
+            "before running tofu apply."
+        )
 
     campaign_slug = slugify_campaign_name(args.campaign)
     run_id = f"{datetime.now(UTC):%Y%m%d}-{campaign_slug}"
@@ -1173,11 +1241,15 @@ def main() -> None:
         # Run it from runner/ to preserve the existing path convention.
         old_cwd = Path.cwd()
         try:
-            import os
-
             os.chdir(RUNNER_DIR)
             create_benchmark_campaign(
-                run_id, vm_prefix, vm_yamls, git_ref, notification_emails=args.notify
+                run_id,
+                vm_prefix,
+                vm_yamls,
+                git_ref,
+                notification_emails=notify_emails,
+                notify_discord=notify_discord,
+                discord_thread_id=args.discord_thread_id,
             )
         finally:
             os.chdir(old_cwd)
@@ -1200,7 +1272,8 @@ def main() -> None:
             years=args.years,
             timeout_seconds=timeout_seconds,
             machine_profile=args.machine_type,
-            notification_emails=args.notify,
+            notification_emails=notify_emails,
+            notify_discord=notify_discord,
         )
 
         print("\nCampaign check")
@@ -1214,7 +1287,9 @@ def main() -> None:
                 f"{campaign_dir.relative_to(REPO_ROOT)}"
             )
             sys.exit(1)
-        print_next_steps(run_id, notification_emails=args.notify)
+        print_next_steps(
+            run_id, notification_emails=notify_emails, notify_discord=notify_discord
+        )
 
     else:
         run_script = create_local_campaign(

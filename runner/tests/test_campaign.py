@@ -188,6 +188,19 @@ class TestCreateBenchmarkCampaign:
         """Without emails, run.tfvars creates no alert."""
         assert "notification_emails" not in self._create(tmp_path, monkeypatch)
 
+    def test_discord_is_written_without_the_webhook(self, tmp_path, monkeypatch):
+        """The thread ID is written, but the webhook URL never is."""
+        tfvars = self._create(
+            tmp_path, monkeypatch, notify_discord=True, discord_thread_id="42"
+        )
+        assert tfvars["notify_discord"] is True
+        assert tfvars["discord_thread_id"] == "42"
+        assert "discord_webhook_url" not in tfvars
+
+    def test_no_discord_by_default(self, tmp_path, monkeypatch):
+        """Without the option, run.tfvars doesn't mention Discord."""
+        assert "notify_discord" not in self._create(tmp_path, monkeypatch)
+
 
 class TestValidateCampaign:
     @pytest.fixture
