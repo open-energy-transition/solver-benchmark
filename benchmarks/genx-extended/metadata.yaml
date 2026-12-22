@@ -68,7 +68,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832658
@@ -94,7 +94,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_co2-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_co2-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832689
@@ -119,7 +119,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_uc-15-24h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_uc-15-24h.mps.gz
     Problem class: MILP
     Size: L
     Num. constraints: 3123898
@@ -148,7 +148,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_co2-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_co2-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832633

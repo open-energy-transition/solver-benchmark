@@ -4,7 +4,7 @@ problems:
       for a diesel generator, PV, battery, and power-conversion components.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/diesel_genset_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-diesel-genset-nonconvex-investment-1-240ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-diesel-genset-nonconvex-investment-1-240ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 4331
@@ -32,7 +32,7 @@ problems:
       cost calculation using oemof.solph Results class.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/economic_results
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-economic-results-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-economic-results-1-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 52567
@@ -59,7 +59,7 @@ problems:
       and minimum up-times.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/house_with_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-with-nonconvex-investment-1-365ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-with-nonconvex-investment-1-365ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2541
@@ -88,7 +88,7 @@ problems:
       and gas boiler.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/house_without_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-without-nonconvex-investment-1-365ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-without-nonconvex-investment-1-365ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2181
@@ -116,7 +116,7 @@ problems:
       aggregation (tsam), optimizing wind, PV, gas supply, and storage capacities.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/time_series_aggragation
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-invest-optimize-all-technologies-using-mp-and-tsam-1-1920ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-invest-optimize-all-technologies-using-mp-and-tsam-1-1920ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 51174
@@ -138,7 +138,7 @@ problems:
       diesel generator efficiency curves with solph.NonConvex and solph.Investment.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/offset_converter_example
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-offset-diesel-genset-nonconvex-investment-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-offset-diesel-genset-nonconvex-investment-1-8760ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2153
@@ -167,7 +167,7 @@ problems:
       plant, storage, and electricity demand; used to demonstrate the Result object.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/result_object
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-result-object-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-result-object-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 43801
@@ -189,7 +189,7 @@ problems:
       units, and combined heat and power, meeting an inelastic electricity demand.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/simple_dispatch
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-simple-dispatch-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-simple-dispatch-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 96360
@@ -212,7 +212,7 @@ problems:
       or custom tags.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/tuple_as_labels
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-tuple-as-label-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-tuple-as-label-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 43801
@@ -234,7 +234,7 @@ problems:
       PV, and gas resource.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v1_invest_optimize_all_technologies.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v1-invest-optimize-all-technologies-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v1-invest-optimize-all-technologies-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 78850
@@ -257,7 +257,7 @@ problems:
       renewable share (~78%) and no storage installation.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v2_invest_optimize_only_gas_and_storage.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v2-invest-optimize-only-gas-and-storage-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v2-invest-optimize-only-gas-and-storage-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 61328
@@ -279,7 +279,7 @@ problems:
       wind and PV, targeting a higher renewable share (~80%) without cost optimization.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v3_invest_optimize_only_storage_with_fossil_share.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v3-invest-optimize-only-storage-with-fossil-share-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v3-invest-optimize-only-storage-with-fossil-share-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 61329
@@ -302,7 +302,7 @@ problems:
       PV capacities, storage is not installed.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v4_invest_optimize_all_technologies_with_fossil_share.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v4-invest-optimize-all-technologies-with-fossil-share-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v4-invest-optimize-all-technologies-with-fossil-share-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 78851

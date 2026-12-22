@@ -133,7 +133,7 @@ problems:
       of sources, converters, storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/00_Tutorial
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-2-node-electricity-supply-system-2-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-2-node-electricity-supply-system-2-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 11597
@@ -156,7 +156,7 @@ problems:
       converters, storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/01_1node_Energy_System_Workflow
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-1-node-energy-system-workflow-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-1-node-energy-system-workflow-1-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 8339
@@ -179,7 +179,7 @@ problems:
       sources, converters, storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/02_EnergyLand
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-energyland-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-energyland-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 40198
@@ -202,7 +202,7 @@ problems:
       storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/03_Multi-regional_Energy_System_Workflow
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-multi-regional-energy-system-workflow-8-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-multi-regional-energy-system-workflow-8-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 44954
@@ -228,7 +228,7 @@ problems:
       framework, demonstrating sources, converters, storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/05_District_Optimization
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-district-optimization-14-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-district-optimization-14-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 32490
@@ -255,7 +255,7 @@ problems:
       water treatment, storage, and transmission infrastructure.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/06_Water_Supply_System
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-water-supply-system-12-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-water-supply-system-12-8760ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 6461
@@ -282,7 +282,7 @@ problems:
       system characteristics.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/blob/develop/examples/08_Spatial_and_technology_aggregation/08a_Spatial_aggregation_of_energy_system_model.ipynb
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-spatial-aggregation-of-energy-system-model-8-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-spatial-aggregation-of-energy-system-model-8-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 15898
@@ -305,7 +305,7 @@ problems:
       and sinks with perfect foresight optimization.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/10_PerfectForesight
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-perfect-foresight-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-perfect-foresight-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 19619
@@ -328,7 +328,7 @@ problems:
       storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/11_Partload
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-hydrogen-partload-1-168ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-hydrogen-partload-1-168ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 3883
