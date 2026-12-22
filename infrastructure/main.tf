@@ -107,7 +107,7 @@ variable "notification_emails" {
 
   validation {
     condition = alltrue([
-      for email in var.notification_emails : can(regex("^[^@ ]+@[^@ ]+[.][^@ ]+$", email))
+      for email in var.notification_emails : can(regex("^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+[.][A-Za-z0-9-]+$", email))
     ])
     error_message = "Each notification email must be an email address."
   }

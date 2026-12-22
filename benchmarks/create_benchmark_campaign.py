@@ -34,7 +34,7 @@ INFRASTRUCTURE_DIR = REPO_ROOT / "infrastructure"
 LOCAL_BENCHMARKS_DIR = INFRASTRUCTURE_DIR / "local" / "benchmarks"
 
 # The same check as notification_emails in infrastructure/main.tf
-EMAIL_PATTERN = re.compile(r"[^@ ]+@[^@ ]+\.[^@ ]+")
+EMAIL_PATTERN = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z0-9-]+")
 
 MACHINE_PROFILES = {
     "short": {
@@ -1090,6 +1090,12 @@ def main() -> None:
 
     if not args.campaign:
         parser.error("--campaign is required unless provided in --configfile")
+
+    if args.notify is not None and (
+        not isinstance(args.notify, list)
+        or not all(isinstance(email, str) for email in args.notify)
+    ):
+        parser.error("--notify must be a list of email addresses")
 
     if args.notify:
         invalid = [email for email in args.notify if not EMAIL_PATTERN.fullmatch(email)]
