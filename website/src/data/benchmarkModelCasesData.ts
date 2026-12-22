@@ -135,7 +135,7 @@ export const benchmarkModelCasesData: IBenchmarkModelCases[] = [
     OEMOF: "false",
     openTEPES: "false",
     PowerModels: "false",
-    PyPSA: "false",
+    PyPSA: "true",
     ReEDS: "false",
     Sienna: "false",
     SpineOpt: "false",
