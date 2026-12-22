@@ -54,7 +54,7 @@ Set the variables in a `run.tfvars` file, such as [`benchmarks/sample_run/run.tf
 | Variable | Description | Default |
 |---|---|---|
 | `project_id` | Google Cloud project | required |
-| `benchmarks_dir` | Folder of the benchmark YAML files, relative to `infrastructure/` | `runtime_optimized` |
+| `benchmarks_dir` | Folder of the benchmark YAML files, relative to `infrastructure/`. The default folder is not included in the repository, so specify an existing directory when configuring a campaign manually. | `runtime_optimized` |
 | `zone` | Zone of the VMs without a `zone` field | `europe-west4-a` |
 | `instance_name` | Prefix of the VM names | `benchmark-instance` |
 | `run_id` | Identifier of the campaign, shared by all its VMs | `<YYYYMMDD_hhmmss>_batch`, at `tofu apply` |
