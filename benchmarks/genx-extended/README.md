@@ -5,7 +5,7 @@
    - `juliaup add 1.9` installs Julia 1.9;
    - `juliaup default 1.9` makes it the default version.
 2. Clone the [GenX](https://github.com/GenXProject/GenX.jl) repository.
-3. Copy the `case_for_oet` case folder into `GenX.jl/`.
+3. Copy the `case_for_oet` case folder into `GenX.jl/`. This folder is not included in this repository and must be obtained separately to reproduce the original benchmark problems.
 4. Replace `GenX.jl/case_for_oet/settings/genx_settings.yml` with one of the `.yml` files of this folder, renamed to `genx_settings.yml`.
 5. Run each case in the GenX.jl Julia project with `include("/path-to-GenX/Run.jl")`, following the [GenX instructions](https://genxproject.github.io/GenX.jl/dev/Getting_Started/examples_casestudies/).
 

@@ -34,7 +34,7 @@ pixi run -e benchmarks python benchmarks/create_benchmark_campaign.py \
 | `--all` | All problems. |
 | `--problem ID [ID ...]` | Problems by their ID in `results/metadata.yaml`. |
 | `--size S M L` | Only the problems of these sizes, among those of `--all` or `--problem`. |
-| `--do-not-skip` | Also the problems with a `Skip because` field, which are left out by default as they time out or run out of memory. |
+| `--do-not-skip` | Also include problems marked with a non-empty `Skip because` field, which are excluded by default (e.g. due to timeouts, memory limits or redundancy). |
 
 For example, to select the S and M problems among two PyPSA problems:
 
