@@ -139,6 +139,30 @@ cd infrastructure
 tofu destroy -var-file benchmarks/<run-id>/run.tfvars -state=states/<run-id>.tfstate
 ```
 
+To choose where the notifications go, add `--notify-via email`, `discord` or `both` (email is the default). Discord posts each failed run to a Discord webhook, optionally in a thread. `notify_via` and `discord_thread_id` can also be set in the config file.
+
+The webhook is a URL of the form `https://discord.com/api/webhooks/<channel-id>/<key>`: the channel ID and the key are two parts of that one URL. To post to a thread instead of the channel, give the thread's ID to the generator. It is not part of the URL.
+
+1. Generate the campaign, with the thread ID if you want one. The generator does not need the webhook URL; it writes `notify_discord = true` and the thread ID to `run.tfvars`:
+
+   ```bash
+   pixi run -e benchmarks python benchmarks/create_benchmark_campaign.py \
+     --campaign my-test --all --notify-via discord --discord-thread-id <thread-id>
+   ```
+
+2. In the terminal where you will run `tofu apply`, on your own computer, set the whole webhook URL as the variable `TF_VAR_discord_webhook_url`. Never write it in a file or commit it:
+
+   ```bash
+   export TF_VAR_discord_webhook_url='<the whole webhook URL>'
+   ```
+
+3. Launch the campaign from the same terminal. `tofu apply` reads the URL from the variable and gives it to the VMs, so you never log in to a VM:
+
+   ```bash
+   cd infrastructure
+   tofu apply -var-file benchmarks/<run-id>/run.tfvars -state=states/<run-id>.tfstate
+   ```
+
 See [infrastructure/README.md](../infrastructure/README.md#failure-notifications) for how the alert works, the permissions it needs and how to test it.
 
 ## Running a local campaign

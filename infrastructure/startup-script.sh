@@ -131,6 +131,12 @@ else
     echo "No solver_configuration field in benchmark YAML, using default solver list for year"
 fi
 
+# Discord notifications of failed runs, if the campaign has them (see
+# runner/utils/alerts.py). The webhook URL is a secret: never print it.
+DISCORD_WEBHOOK_URL=$(curl -sf -H "Metadata-Flavor: Google" "http://metadata.google.internal/computeMetadata/v1/instance/attributes/discord_webhook_url" 2>/dev/null || echo "")
+DISCORD_THREAD_ID=$(curl -sf -H "Metadata-Flavor: Google" "http://metadata.google.internal/computeMetadata/v1/instance/attributes/discord_thread_id" 2>/dev/null || echo "")
+export DISCORD_WEBHOOK_URL DISCORD_THREAD_ID
+
 # Run runner.benchmark with our years and the run_id
 echo "Starting benchmarks for years: ${YEARS_ARGS[*]} with run_id: ${RUN_ID}"
 pixi run --locked -e runner python -m runner.benchmark \

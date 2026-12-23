@@ -2,7 +2,8 @@
 # file in benchmarks_dir, each running startup-script.sh. With
 # notification_emails, it also creates an alert policy that emails them when a
 # run of this campaign ends in ER or OOM, which `tofu destroy` deletes once the
-# campaign is over. See README.md.
+# campaign is over. With notify_discord, the VMs also post these failures to a
+# Discord webhook. See README.md.
 
 terraform {
     required_providers {
@@ -113,6 +114,35 @@ variable "notification_emails" {
   }
 }
 
+variable "notify_discord" {
+  description = "Post the runs of this campaign that end in ER or OOM to the Discord webhook discord_webhook_url."
+  type        = bool
+  default     = false
+}
+
+variable "discord_webhook_url" {
+  description = "Discord webhook URL, a secret: set it with the TF_VAR_discord_webhook_url environment variable, never in a file. Required with notify_discord."
+  type        = string
+  default     = ""
+  sensitive   = true
+
+  validation {
+    condition     = var.discord_webhook_url == "" || can(regex("^https://(discord|discordapp)[.]com/api/webhooks/[0-9]+/[A-Za-z0-9_-]+$", var.discord_webhook_url))
+    error_message = "discord_webhook_url must be a Discord webhook URL, https://discord.com/api/webhooks/<channel-id>/<key>, without a thread_id."
+  }
+}
+
+variable "discord_thread_id" {
+  description = "ID of the Discord thread to post to. The webhook's channel itself if empty."
+  type        = string
+  default     = ""
+
+  validation {
+    condition     = can(regex("^[0-9]*$", var.discord_thread_id))
+    error_message = "discord_thread_id must be a number."
+  }
+}
+
 locals {
   # The run_id provided, or else one generated from the current date and time,
   # e.g. 20251106_153156_batch
@@ -153,6 +183,7 @@ locals {
       }
   }
 
+  discord_enabled = var.notify_discord
   alerts_enabled = length(var.notification_emails) > 0
   run_id_label   = substr(replace(lower(local.shared_run_id), "/[^a-z0-9_-]/", "-"), 0, 63)
 
@@ -260,6 +291,15 @@ resource "google_compute_instance" "benchmark_instances" {
     reference_benchmark_interval = tostring(var.reference_benchmark_interval)
     run_id = local.shared_run_id
     git_ref = var.git_ref
+    discord_webhook_url = local.discord_enabled ? var.discord_webhook_url : null
+    discord_thread_id = local.discord_enabled && var.discord_thread_id != "" ? var.discord_thread_id : null
+  }
+
+  lifecycle {
+    precondition {
+      condition     = !var.notify_discord || var.discord_webhook_url != ""
+      error_message = "notify_discord needs the webhook: export TF_VAR_discord_webhook_url=<webhook URL>."
+    }
   }
 
   # Add the startup script from external file
