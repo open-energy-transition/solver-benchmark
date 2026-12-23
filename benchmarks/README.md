@@ -13,6 +13,7 @@ Each folder holds the metadata of the problems of one modelling framework or sou
 | [`oemof`](oemof/metadata.yaml) | oemof-solph | Open Energy Transition, from the [oemof-solph](https://github.com/oemof/oemof-solph) examples |
 | [`opentepes`](opentepes/README.md) | openTEPES | Universidad Pontificia Comillas |
 | [`plain_pypsa`](plain_pypsa/README.md) | PyPSA | Open Energy Transition |
+| [`prepshot`](prepshot/README.md) | PREP-SHOT | PREP-NexT Lab, National University of Singapore |
 | [`pypsa`](pypsa/README.md) | PyPSA-Eur | Open Energy Transition |
 | [`reeds`](reeds/README.md) | ReEDS | National Laboratory of the Rockies |
 | [`spineopt`](spineopt/README.md) | SpineOpt | Alvaro Porras and Diego Tejada |
