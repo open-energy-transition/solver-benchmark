@@ -1,0 +1,14 @@
+# Dispatch-only optimization of the existing electricity system.
+planning_horizons: [2025]
+electricity:
+    transmission_limit: v1
+    extendable_carriers:
+        Generator: []
+        StorageUnit: []
+        Store: []
+        Link: []
+    estimate_battery_capacities: true
+solving:
+    options:
+        load_shedding:
+            enable: true

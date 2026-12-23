@@ -5800,6 +5800,7 @@ problems:
     Realistic: true
     Realistic motivation: Sufficient spatial and temporal resolution over the considered
       time horizon to allow the benchmark to be defined as Realistic.
+    Skip because: Redundant (intermediate spatial scaling point)
     Application: Infrastructure & Capacity Expansion
     Sectoral focus: Power-only
     Sectors: Electric
@@ -8420,6 +8421,622 @@ problems:
     Sectoral focus: Power-only
     Sectors: Electric
     Time horizon: Single period (2050)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-4-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 2549160
+    Num. variables: 1086064
+    Num. nonzeros: 4563784
+    Num. continuous variables: 1086064
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 4 nodes
+    Temporal resolution: 1 hour
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-4-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-3h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 849720
+    Num. variables: 362036
+    Num. nonzeros: 1521276
+    Num. continuous variables: 362036
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 4 nodes
+    Temporal resolution: 3 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-4-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-12h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 212430
+    Num. variables: 90516
+    Num. nonzeros: 380326
+    Num. continuous variables: 90516
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 4 nodes
+    Temporal resolution: 12 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-4-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-4-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 106215
+    Num. variables: 45260
+    Num. nonzeros: 190165
+    Num. continuous variables: 45260
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 4 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-10-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 5571360
+    Num. variables: 2391128
+    Num. nonzeros: 10134968
+    Num. continuous variables: 2391128
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 10 nodes
+    Temporal resolution: 1 hour
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-10-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-3h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 1857120
+    Num. variables: 797072
+    Num. nonzeros: 3378352
+    Num. continuous variables: 797072
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 10 nodes
+    Temporal resolution: 3 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-10-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-12h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 464280
+    Num. variables: 199282
+    Num. nonzeros: 844602
+    Num. continuous variables: 199282
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 10 nodes
+    Temporal resolution: 12 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-10-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-10-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 232140
+    Num. variables: 99645
+    Num. nonzeros: 422305
+    Num. continuous variables: 99645
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 10 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-20-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-20-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 10214160
+    Num. variables: 4379296
+    Num. nonzeros: 18649336
+    Num. continuous variables: 4379296
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 20 nodes
+    Temporal resolution: 1 hour
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-20-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-20-3h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 3404720
+    Num. variables: 1459824
+    Num. nonzeros: 6216504
+    Num. continuous variables: 1459824
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 20 nodes
+    Temporal resolution: 3 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-20-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-20-12h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 851180
+    Num. variables: 364984
+    Num. nonzeros: 1554154
+    Num. continuous variables: 364984
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 20 nodes
+    Temporal resolution: 12 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-20-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-20-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 425590
+    Num. variables: 182500
+    Num. nonzeros: 777085
+    Num. continuous variables: 182500
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 20 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-50-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 22110240
+    Num. variables: 9441960
+    Num. nonzeros: 40522440
+    Num. continuous variables: 9441960
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 1 hour
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-50-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-3h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 7370080
+    Num. variables: 3147422
+    Num. nonzeros: 13507582
+    Num. continuous variables: 3147422
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 3 hours
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-50-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-12h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 1842520
+    Num. variables: 786903
+    Num. nonzeros: 3376943
+    Num. continuous variables: 786903
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 12 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-de-elec-dispatch-50-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for Germany
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-de-elec-dispatch-50-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 921260
+    Num. variables: 393463
+    Num. nonzeros: 1688483
+    Num. continuous variables: 393463
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-50-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 26218680
+    Num. variables: 10599600
+    Num. nonzeros: 48004800
+    Num. continuous variables: 10599600
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 1 hour
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-50-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-3h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 8739560
+    Num. variables: 3533200
+    Num. nonzeros: 16001600
+    Num. continuous variables: 3533200
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 3 hours
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-50-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-12h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 2184890
+    Num. variables: 883300
+    Num. nonzeros: 4000400
+    Num. continuous variables: 883300
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 12 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-50-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-50-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 1092445
+    Num. variables: 441650
+    Num. nonzeros: 2000200
+    Num. continuous variables: 441650
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 50 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-100-1h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-1h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 50159760
+    Num. variables: 19745040
+    Num. nonzeros: 92996160
+    Num. continuous variables: 19745040
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 100 nodes
+    Temporal resolution: 1 hour
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-100-3h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-3h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 16719920
+    Num. variables: 6581680
+    Num. nonzeros: 30998720
+    Num. continuous variables: 6581680
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 100 nodes
+    Temporal resolution: 3 hours
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-100-12h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-12h.mps.gz
+    Problem class: LP
+    Size: L
+    Num. constraints: 4179980
+    Num. variables: 1645420
+    Num. nonzeros: 7749680
+    Num. continuous variables: 1645420
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 100 nodes
+    Temporal resolution: 12 hours
+    Realistic: true
+    Realistic motivation: Sufficient spatial and temporal resolution over the considered
+      time horizon to allow the benchmark to be defined as Realistic.
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
+    Model name: PyPSA-Eur
+  pypsa-eur-elec-dispatch-100-24h:
+    Short description: Power-sector PyPSA-Eur operational dispatch runs for all Europe
+      (year 2025) with fixed existing capacities.
+    Contributor(s)/Source: Daniele Lerede, Open Energy Transition
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-eur-elec-dispatch-100-24h.mps.gz
+    Problem class: LP
+    Size: M
+    Num. constraints: 2089990
+    Num. variables: 822710
+    Num. nonzeros: 3874840
+    Num. continuous variables: 822710
+    Num. integer variables: 0
+    Share integer variables: 0.0
+    MILP features: []
+    Modelling framework: PyPSA
+    Version: PyPSA-Eur 84b13ce998225bd282837fedcb69c3faf81510b5
+    Spatial resolution: 100 nodes
+    Temporal resolution: 24 hours
+    Realistic: false
+    Application: Operational
+    Sectoral focus: Power-only
+    Sectors: Electric
+    Time horizon: Single period (2025)
     Model name: PyPSA-Eur
   ReEDS-USA-CapacityExpansion-132-416ts:
     Short description: 132-zone representation of contiguous USA with 416 time slices

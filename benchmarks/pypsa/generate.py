@@ -148,6 +148,7 @@ def select_yaml_files(
     benchmark_yaml_map = {
         "pypsa-eur-elec": [
             "pypsa-eur-elec.yaml",
+            "pypsa-eur-elec-dispatch.yaml",
             "pypsa-eur-elec-dfp.yaml",
             "pypsa-eur-elec-trex_copt.yaml",
             "pypsa-eur-elec-trex_copt-dfp.yaml",
@@ -307,7 +308,7 @@ def build_benchmark_config(
     clusters: int,
     time_resolution: str,
     bench_type: str,
-    horizon: str = "2050",
+    horizon: str | None = None,
     benchmark_id: str | None = None,
     germany: bool = False,
 ) -> dict:
@@ -327,7 +328,7 @@ def build_benchmark_config(
     bench_type : str
         Benchmark type, either "elec" or "sec".
     horizon : str, optional
-        Planning horizon. Defaults to "2050".
+        Planning horizon. Defaults to the benchmark override or 2050.
     benchmark_id : str or None, optional
         Benchmark identifier used to configure the run.
     germany : bool, optional
@@ -348,6 +349,13 @@ def build_benchmark_config(
 
     final_cfg = recursive_merge(deepcopy(default_cfg), deepcopy(bench_cfg))
 
+    if horizon is None:
+        horizons = bench_cfg.get("planning_horizons", [2050])
+        if len(horizons) != 1:
+            raise ValueError(
+                "Benchmark configuration must specify one planning horizon"
+            )
+        horizon = str(horizons[0])
     final_cfg["planning_horizons"] = [int(horizon)]
 
     final_cfg.setdefault("clustering", {}).setdefault("cluster_network", {})
@@ -406,8 +414,6 @@ if __name__ == "__main__":
             raise ValueError(f"Unknown configuration: {args.configuration}")
 
     bench_type = "elec" if "elec" in args.benchmark_name else "sec"
-    horizon = "2050"
-
     output_dir = pathlib.Path(args.output_dir).expanduser().resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -431,11 +437,11 @@ if __name__ == "__main__":
                     clusters,
                     time_resolution,
                     bench_type,
-                    horizon,
                     benchmark_id=benchmark_id,
                     germany=args.germany,
                 )
 
+                horizon = str(config["planning_horizons"][0])
                 config_path = output_dir / f"{benchmark_id}.yaml"
                 problem_path = output_dir / (f"{benchmark_id}{args.file_extension}")
                 prepared_network_path = output_dir / f"{benchmark_id}.nc"
@@ -472,4 +478,6 @@ if __name__ == "__main__":
                     "--horizon",
                     horizon,
                 ]
+                if bench_file.stem == "pypsa-eur-elec-dispatch":
+                    export_cmd.append("--dispatch-only")
                 subprocess.run(export_cmd, check=True)
