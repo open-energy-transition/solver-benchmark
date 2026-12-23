@@ -4,7 +4,7 @@ problems:
       This run considers a base scenario without decarbonization constraints.
     Contributor(s)/Source: E4SMA
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-base-31-20ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-base-31-20ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 6027253
@@ -27,7 +27,7 @@ problems:
       This run considers a base scenario with a net-zero decarbonization constraints.
     Contributor(s)/Source: E4SMA
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-netzero-31-20ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-netzero-31-20ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 5063755

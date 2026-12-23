@@ -4,7 +4,7 @@ problems:
       infrastructure model for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 140165
@@ -26,7 +26,7 @@ problems:
       + battery infrastructure model for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 201486
@@ -49,7 +49,7 @@ problems:
       year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 219005
@@ -75,7 +75,7 @@ problems:
       infrastructure model with CO2 emission limit for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 140166
@@ -98,7 +98,7 @@ problems:
       horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 157684
@@ -125,7 +125,7 @@ problems:
       investment capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 219009
@@ -153,7 +153,7 @@ problems:
       for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 140170
@@ -179,7 +179,7 @@ problems:
       model with integer investment capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 140170
@@ -206,7 +206,7 @@ problems:
       capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 157687
@@ -234,7 +234,7 @@ problems:
       year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 201491

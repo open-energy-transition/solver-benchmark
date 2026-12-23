@@ -132,7 +132,7 @@ problems:
       of sources, converters, storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/00_Tutorial
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-2-node-electricity-supply-system-2-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-2-node-electricity-supply-system-2-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 11597
@@ -155,7 +155,7 @@ problems:
       converters, storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/01_1node_Energy_System_Workflow
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-1-node-energy-system-workflow-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-1-node-energy-system-workflow-1-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 8339
@@ -178,7 +178,7 @@ problems:
       sources, converters, storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/02_EnergyLand
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-energyland-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-energyland-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 40198
@@ -201,7 +201,7 @@ problems:
       storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/03_Multi-regional_Energy_System_Workflow
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-multi-regional-energy-system-workflow-8-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-multi-regional-energy-system-workflow-8-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 44954
@@ -227,7 +227,7 @@ problems:
       framework, demonstrating sources, converters, storage, transmission, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/05_District_Optimization
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-district-optimization-14-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-district-optimization-14-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 32490
@@ -254,7 +254,7 @@ problems:
       water treatment, storage, and transmission infrastructure.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/06_Water_Supply_System
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-water-supply-system-12-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-water-supply-system-12-8760ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 6461
@@ -281,7 +281,7 @@ problems:
       system characteristics.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/blob/develop/examples/08_Spatial_and_technology_aggregation/08a_Spatial_aggregation_of_energy_system_model.ipynb
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-spatial-aggregation-of-energy-system-model-8-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-spatial-aggregation-of-energy-system-model-8-8760ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 15898
@@ -304,7 +304,7 @@ problems:
       and sinks with perfect foresight optimization.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/10_PerfectForesight
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-perfect-foresight-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-perfect-foresight-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 19619
@@ -327,7 +327,7 @@ problems:
       storage, and sinks.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/FZJ-IEK3-VSA/FINE/tree/develop/examples/11_Partload
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-hydrogen-partload-1-168ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/FINE-hydrogen-partload-1-168ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 3883
@@ -355,7 +355,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832658
@@ -381,7 +381,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_co2-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_co2-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832689
@@ -406,7 +406,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_uc-15-24h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_trex_uc-15-24h.mps.gz
     Problem class: MILP
     Size: L
     Num. constraints: 3123898
@@ -435,7 +435,7 @@ problems:
     Contributor(s)/Source: Gabe Mantegna, Princeton University; Daniele Lerede, Open
       Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_co2-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-elec_co2-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 11832633
@@ -461,7 +461,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-1_three_zones-no_uc-3-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-1_three_zones-no_uc-3-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 114590
@@ -486,7 +486,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-2_three_zones_w_electrolyzer-no_uc-3-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-2_three_zones_w_electrolyzer-no_uc-3-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 175579
@@ -512,7 +512,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-3_three_zones_w_co2_capture-no_uc-3-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-3_three_zones_w_co2_capture-no_uc-3-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 114590
@@ -550,7 +550,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-4_three_zones_w_policies_slack-no_uc-3-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-4_three_zones_w_policies_slack-no_uc-3-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 127529
@@ -575,7 +575,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-6_three_zones_w_multistage-no_uc-3-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-6_three_zones_w_multistage-no_uc-3-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 114708
@@ -599,7 +599,7 @@ problems:
     Contributor(s)/Source: https://github.com/jump-dev/open-energy-modeling-benchmarks;
       Daniele Lerede, Open Energy Transition
     License: Model code licensed MIT, benchmark instances not licensed yet
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-10_IEEE_9_bus_DC_OPF-no_uc-9-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/genx-10_IEEE_9_bus_DC_OPF-no_uc-9-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 1051206
@@ -2786,7 +2786,7 @@ problems:
       for a diesel generator, PV, battery, and power-conversion components.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/diesel_genset_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-diesel-genset-nonconvex-investment-1-240ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-diesel-genset-nonconvex-investment-1-240ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 4331
@@ -2814,7 +2814,7 @@ problems:
       cost calculation using oemof.solph Results class.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/economic_results
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-economic-results-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-economic-results-1-8760ts.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 52567
@@ -2841,7 +2841,7 @@ problems:
       and minimum up-times.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/house_with_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-with-nonconvex-investment-1-365ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-with-nonconvex-investment-1-365ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2541
@@ -2870,7 +2870,7 @@ problems:
       and gas boiler.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/invest_nonconvex_flow_examples/house_without_nonconvex_investment.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-without-nonconvex-investment-1-365ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-house-without-nonconvex-investment-1-365ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2181
@@ -2898,7 +2898,7 @@ problems:
       aggregation (tsam), optimizing wind, PV, gas supply, and storage capacities.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/time_series_aggragation
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-invest-optimize-all-technologies-using-mp-and-tsam-1-1920ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-invest-optimize-all-technologies-using-mp-and-tsam-1-1920ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 51174
@@ -2920,7 +2920,7 @@ problems:
       diesel generator efficiency curves with solph.NonConvex and solph.Investment.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/offset_converter_example
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-offset-diesel-genset-nonconvex-investment-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-offset-diesel-genset-nonconvex-investment-1-8760ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 2153
@@ -2949,7 +2949,7 @@ problems:
       plant, storage, and electricity demand; used to demonstrate the Result object.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/result_object
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-result-object-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-result-object-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 43801
@@ -2971,7 +2971,7 @@ problems:
       units, and combined heat and power, meeting an inelastic electricity demand.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/simple_dispatch
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-simple-dispatch-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-simple-dispatch-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 96360
@@ -2994,7 +2994,7 @@ problems:
       or custom tags.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/tree/dev/examples/tuple_as_labels
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-tuple-as-label-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-tuple-as-label-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 43801
@@ -3016,7 +3016,7 @@ problems:
       PV, and gas resource.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v1_invest_optimize_all_technologies.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v1-invest-optimize-all-technologies-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v1-invest-optimize-all-technologies-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 78850
@@ -3039,7 +3039,7 @@ problems:
       renewable share (~78%) and no storage installation.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v2_invest_optimize_only_gas_and_storage.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v2-invest-optimize-only-gas-and-storage-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v2-invest-optimize-only-gas-and-storage-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 61328
@@ -3061,7 +3061,7 @@ problems:
       wind and PV, targeting a higher renewable share (~80%) without cost optimization.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v3_invest_optimize_only_storage_with_fossil_share.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v3-invest-optimize-only-storage-with-fossil-share-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v3-invest-optimize-only-storage-with-fossil-share-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 61329
@@ -3084,7 +3084,7 @@ problems:
       PV capacities, storage is not installed.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/oemof/oemof-solph/blob/dev/examples/storage_investment/v4_invest_optimize_all_technologies_with_fossil_share.py
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v4-invest-optimize-all-technologies-with-fossil-share-1-8760ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/OEMOF-v4-invest-optimize-all-technologies-with-fossil-share-1-8760ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 78851
@@ -3137,7 +3137,7 @@ problems:
       infrastructure model for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 140165
@@ -3159,7 +3159,7 @@ problems:
       + battery infrastructure model for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 201486
@@ -3182,7 +3182,7 @@ problems:
       year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 219005
@@ -3208,7 +3208,7 @@ problems:
       infrastructure model with CO2 emission limit for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-1-1h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 140166
@@ -3231,7 +3231,7 @@ problems:
       horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 157684
@@ -3258,7 +3258,7 @@ problems:
       investment capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-ucgas-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 219009
@@ -3286,7 +3286,7 @@ problems:
       for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-co2-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 140170
@@ -3312,7 +3312,7 @@ problems:
       model with integer investment capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 140170
@@ -3339,7 +3339,7 @@ problems:
       capacity for a single year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely-ucgas-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 157687
@@ -3367,7 +3367,7 @@ problems:
       year-time horizon.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-mod-1-1h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/pypsa-power%2Bely%2Bbattery-mod-1-1h.mps.gz
     Problem class: MILP
     Size: M
     Num. constraints: 201491
@@ -9349,7 +9349,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-5-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-5-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 2038564
@@ -9374,7 +9374,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-10-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-10-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 4203046
@@ -9400,7 +9400,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-15-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-15-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 6491422
@@ -9425,7 +9425,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-32-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-32-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 14588407
@@ -9452,7 +9452,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-3-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-3-168h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 441668
@@ -9477,7 +9477,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-10-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-10-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1675156
@@ -9502,7 +9502,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 2370817
@@ -9528,7 +9528,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-26-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-26-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 4022362
@@ -9550,7 +9550,7 @@ problems:
       functionality and several custom modules.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch_tutorial/tree/master/3_zone_tiny
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-tiny-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-tiny-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 795
@@ -9578,7 +9578,7 @@ problems:
       and selected custom modules.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/3zone_toy
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-toy-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-toy-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 775
@@ -9608,7 +9608,7 @@ problems:
       scenario-based stochastic optimization in a multi-period power system context.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/3zone_toy_stochastic_PySP
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3zone-toy-stochastic-PySP-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3zone-toy-stochastic-PySP-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 716
@@ -9637,7 +9637,7 @@ problems:
       \ constraint."
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/carbon_cap
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-carbon-cap-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-carbon-cap-3-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 773
@@ -9661,7 +9661,7 @@ problems:
       \ pathways, and dual-fuel natural-gas/hydrogen power plants."
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/hydrogen
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-hydrogen-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-hydrogen-3-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 863
@@ -9685,7 +9685,7 @@ problems:
       a DER for better accounting of distribution losses.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/planning_reserves
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-planning-reserves-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-planning-reserves-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 784
@@ -9711,7 +9711,7 @@ problems:
     Short description: A retrofit-enabled variant of the 3-zone toy model
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/retrofits
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-retrofits-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-retrofits-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 1597
@@ -9738,7 +9738,7 @@ problems:
       Portfolio Standard (RPS) policy.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/rps_simple
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-rps-simple-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-rps-simple-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 777
@@ -9765,7 +9765,7 @@ problems:
       4 future years and 6 time slices (day/night, intermediate/summer/winter).
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/https://github.com/TemoaProject/temoacloud
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-utopia-1-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-utopia-1-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 1505
@@ -9787,7 +9787,7 @@ problems:
       and 8 future periods in absence of further constraints.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594079
@@ -9811,7 +9811,7 @@ problems:
       U.S. Nationally Determined Contributions (NDC).
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NDC-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NDC-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594091
@@ -9836,7 +9836,7 @@ problems:
       net-zero CO2 emissions by 2050.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594085
@@ -9860,7 +9860,7 @@ problems:
       for US states from stated policies.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_SP-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_SP-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594116
@@ -9885,7 +9885,7 @@ problems:
       net-zero CO2 emissions by 2050.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ_trunc_4periods-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ_trunc_4periods-9-12ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 665474
@@ -9908,7 +9908,7 @@ problems:
       This run considers a base scenario without decarbonization constraints.
     Contributor(s)/Source: E4SMA
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-base-31-20ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-base-31-20ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 6027253
@@ -9931,7 +9931,7 @@ problems:
       This run considers a base scenario with a net-zero decarbonization constraints.
     Contributor(s)/Source: E4SMA
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-netzero-31-20ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/TIMES-GEO-global-netzero-31-20ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 5063755

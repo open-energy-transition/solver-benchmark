@@ -6,7 +6,7 @@ problems:
       4 future years and 6 time slices (day/night, intermediate/summer/winter).
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/https://github.com/TemoaProject/temoacloud
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-utopia-1-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-utopia-1-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 1505
@@ -28,7 +28,7 @@ problems:
       and 8 future periods in absence of further constraints.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594079
@@ -52,7 +52,7 @@ problems:
       U.S. Nationally Determined Contributions (NDC).
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NDC-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NDC-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594091
@@ -77,7 +77,7 @@ problems:
       net-zero CO2 emissions by 2050.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594085
@@ -101,7 +101,7 @@ problems:
       for US states from stated policies.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_SP-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_SP-9-12ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1594116
@@ -126,7 +126,7 @@ problems:
       net-zero CO2 emissions by 2050.
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; https://github.com/TemoaProject/oeo
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ_trunc_4periods-9-12ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/temoa-US_9R_TS_NZ_trunc_4periods-9-12ts.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 665474

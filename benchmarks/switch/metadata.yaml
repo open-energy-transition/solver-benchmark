@@ -5,7 +5,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-5-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-5-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 2038564
@@ -30,7 +30,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-10-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-10-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 4203046
@@ -56,7 +56,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-15-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-15-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 6491422
@@ -81,7 +81,7 @@ problems:
       inputs based on a 2020 base year.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch-china-open-model
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-32-433ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-China-open-model-32-433ts.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 14588407
@@ -108,7 +108,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-3-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-3-168h.mps.gz
     Problem class: LP
     Size: M
     Num. constraints: 441668
@@ -133,7 +133,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-10-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-10-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 1675156
@@ -158,7 +158,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-15-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-15-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 2370817
@@ -184,7 +184,7 @@ problems:
     Contributor(s)/Source: Daniele Lerede, Open Energy Transition; Vamsi Priya Goli,
       Open Energy Transition; https://github.com/switch-model/Switch-USA-PG
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-26-168h.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-USA-PG-26-168h.mps.gz
     Problem class: LP
     Size: L
     Num. constraints: 4022362
@@ -206,7 +206,7 @@ problems:
       functionality and several custom modules.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch_tutorial/tree/master/3_zone_tiny
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-tiny-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-tiny-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 795
@@ -234,7 +234,7 @@ problems:
       and selected custom modules.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/3zone_toy
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-toy-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3-zone-toy-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 775
@@ -264,7 +264,7 @@ problems:
       scenario-based stochastic optimization in a multi-period power system context.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/3zone_toy_stochastic_PySP
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3zone-toy-stochastic-PySP-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-3zone-toy-stochastic-PySP-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 716
@@ -292,7 +292,7 @@ problems:
       is relaxed to enable meaningful dual values on the carbon cost constraint.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/carbon_cap
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-carbon-cap-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-carbon-cap-3-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 773
@@ -316,7 +316,7 @@ problems:
       dual-fuel natural-gas/hydrogen power plants.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/hydrogen
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-hydrogen-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-hydrogen-3-6ts.mps.gz
     Problem class: LP
     Size: S
     Num. constraints: 863
@@ -340,7 +340,7 @@ problems:
       a DER for better accounting of distribution losses.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/planning_reserves
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-planning-reserves-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-planning-reserves-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 784
@@ -366,7 +366,7 @@ problems:
     Short description: A retrofit-enabled variant of the 3-zone toy model
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/retrofits
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-retrofits-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-retrofits-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 1597
@@ -393,7 +393,7 @@ problems:
       Portfolio Standard (RPS) policy.
     Contributor(s)/Source: Vamsi Priya Goli, Open Energy Transition; https://github.com/switch-model/switch/tree/master/examples/rps_simple
     License: CC BY 4.0
-    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-rps-simple-3-6ts.lp.gz
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/SWITCH-rps-simple-3-6ts.mps.gz
     Problem class: MILP
     Size: S
     Num. constraints: 777
