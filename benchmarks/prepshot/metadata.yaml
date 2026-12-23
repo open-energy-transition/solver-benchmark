@@ -1,0 +1,188 @@
+# https://github.com/PREP-NexT/PREP-SHOT
+problems:
+  prepshot-msea-5-24h:
+    Short description: >-
+      Multi-year (2030-2050) power system capacity expansion model for five
+      Mainland Southeast Asian countries with 95 plant-level cascading
+      hydropower stations, river travel-time water balance, multi-duration
+      energy storage, variable renewables, and national CO2 emission caps,
+      aggregated to 24-hour time steps (365 steps per modelled year).
+    Contributor(s)/Source: >-
+      Zhanwei Liu, Zhouyan Li, Xiaogang He (PREP-NexT Lab, National University
+      of Singapore), https://github.com/PREP-NexT/PREP-SHOT
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/prepshot-msea-5-24h.mps.gz
+    Modelling framework: PREP-SHOT
+    Version: Git commit SHA 1b87c58dfbd22fb509db5944ccd14fd3d30416fd
+    MILP features: []
+    Geographic scope: Mainland Southeast Asia (Cambodia, Laos, Myanmar, Thailand, Vietnam)
+    Spatial resolution: 5 zones
+    Temporal interval: 2030-2050
+    Temporal sampling: Full year (365 daily blocks per milestone year)
+    Temporal resolution: 24-hour time steps
+    Optimization periods: 1
+    Energy carriers:
+      - Electricity
+    Demand sectors:
+      - Electricity (aggregate)
+    Supply and transformation:
+      - Renewables Variable
+      - Renewables Dispatchable
+      - Conventional Power
+    Storage and networks:
+      - Power Grid
+      - Short Term Storage
+      - Long Term Storage
+    Policy: National CO2 emission caps (2030-2050)
+    Realistic: false
+    Notes: >-
+      Model equations follow PREP-SHOT (Liu & He, 2023, Nature Water 1,
+      778-789, https://doi.org/10.1038/s44221-023-00126-0). Three milestone
+      years (2030, 2040, 2050) are optimized jointly in a single
+      perfect-foresight LP with fixed-head linear cascading hydropower (95
+      stations, 57 river links). Variable and constraint names are anonymized
+      (c*, r*). Built with PREP-SHOT's default internal numerical scaling (Mm3
+      reservoir storage, ktCO2 sparse emission reduction tree).
+
+  prepshot-msea-5-6h:
+    Short description: >-
+      Multi-year (2030-2050) power system capacity expansion model for five
+      Mainland Southeast Asian countries with 95 plant-level cascading
+      hydropower stations, river travel-time water balance, multi-duration
+      energy storage, variable renewables, and national CO2 emission caps,
+      aggregated to 6-hour time steps (1,460 steps per modelled year).
+    Contributor(s)/Source: >-
+      Zhanwei Liu, Zhouyan Li, Xiaogang He (PREP-NexT Lab, National University
+      of Singapore), https://github.com/PREP-NexT/PREP-SHOT
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/prepshot-msea-5-6h.mps.gz
+    Modelling framework: PREP-SHOT
+    Version: Git commit SHA 1b87c58dfbd22fb509db5944ccd14fd3d30416fd
+    MILP features: []
+    Geographic scope: Mainland Southeast Asia (Cambodia, Laos, Myanmar, Thailand, Vietnam)
+    Spatial resolution: 5 zones
+    Temporal interval: 2030-2050
+    Temporal sampling: Full year (1,460 6-hour blocks per milestone year)
+    Temporal resolution: 6-hour time steps
+    Optimization periods: 1
+    Energy carriers:
+      - Electricity
+    Demand sectors:
+      - Electricity (aggregate)
+    Supply and transformation:
+      - Renewables Variable
+      - Renewables Dispatchable
+      - Conventional Power
+    Storage and networks:
+      - Power Grid
+      - Short Term Storage
+      - Long Term Storage
+    Policy: National CO2 emission caps (2030-2050)
+    Realistic: false
+    Notes: >-
+      Model equations follow PREP-SHOT (Liu & He, 2023, Nature Water 1,
+      778-789, https://doi.org/10.1038/s44221-023-00126-0). Three milestone
+      years (2030, 2040, 2050) are optimized jointly in a single
+      perfect-foresight LP with fixed-head linear cascading hydropower (95
+      stations, 57 river links). Variable and constraint names are anonymized
+      (c*, r*). Built with PREP-SHOT's default internal numerical scaling (Mm3
+      reservoir storage, ktCO2 sparse emission reduction tree).
+
+  prepshot-msea-5-3h:
+    Short description: >-
+      Multi-year (2030-2050) power system capacity expansion model for five
+      Mainland Southeast Asian countries with 95 plant-level cascading
+      hydropower stations, river travel-time water balance, multi-duration
+      energy storage, variable renewables, and national CO2 emission caps,
+      at 3-hour temporal resolution (2,920 steps per modelled year).
+    Contributor(s)/Source: >-
+      Zhanwei Liu, Zhouyan Li, Xiaogang He (PREP-NexT Lab, National University
+      of Singapore), https://github.com/PREP-NexT/PREP-SHOT
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/prepshot-msea-5-3h.mps.gz
+    Modelling framework: PREP-SHOT
+    Version: Git commit SHA 1b87c58dfbd22fb509db5944ccd14fd3d30416fd
+    MILP features: []
+    Geographic scope: Mainland Southeast Asia (Cambodia, Laos, Myanmar, Thailand, Vietnam)
+    Spatial resolution: 5 zones
+    Temporal interval: 2030-2050
+    Temporal sampling: Full year (2,920 3-hour blocks per milestone year)
+    Temporal resolution: 3-hour time steps
+    Optimization periods: 1
+    Energy carriers:
+      - Electricity
+    Demand sectors:
+      - Electricity (aggregate)
+    Supply and transformation:
+      - Renewables Variable
+      - Renewables Dispatchable
+      - Conventional Power
+    Storage and networks:
+      - Power Grid
+      - Short Term Storage
+      - Long Term Storage
+    Policy: National CO2 emission caps (2030-2050)
+    Realistic: true
+    Realistic motivation: >-
+      Captures multi-year (2030-2050) power system expansion across five
+      Mainland Southeast Asian countries with 95 real plant-level cascading
+      hydropower reservoirs, river-network travel delays, multi-duration
+      storage, and full-year 3-hourly renewable and inflow dynamics.
+    Notes: >-
+      Model equations follow PREP-SHOT (Liu & He, 2023, Nature Water 1,
+      778-789, https://doi.org/10.1038/s44221-023-00126-0). Three milestone
+      years (2030, 2040, 2050) are optimized jointly in a single
+      perfect-foresight LP with fixed-head linear cascading hydropower (95
+      stations, 57 river links). Variable and constraint names are anonymized
+      (c*, r*). Built with PREP-SHOT's default internal numerical scaling (Mm3
+      reservoir storage, ktCO2 sparse emission reduction tree).
+
+  prepshot-msea-5-1h:
+    Short description: >-
+      Multi-year (2030-2050) power system capacity expansion model for five
+      Mainland Southeast Asian countries with 95 plant-level cascading
+      hydropower stations, river travel-time water balance, multi-duration
+      energy storage, variable renewables, and national CO2 emission caps,
+      at full hourly resolution (8,760 hours per modelled year).
+    Contributor(s)/Source: >-
+      Zhanwei Liu, Zhouyan Li, Xiaogang He (PREP-NexT Lab, National University
+      of Singapore), https://github.com/PREP-NexT/PREP-SHOT
+    License: CC BY 4.0
+    URL: https://storage.googleapis.com/solver-benchmarks/instances/prepshot-msea-5-1h.mps.gz
+    Modelling framework: PREP-SHOT
+    Version: Git commit SHA 1b87c58dfbd22fb509db5944ccd14fd3d30416fd
+    MILP features: []
+    Geographic scope: Mainland Southeast Asia (Cambodia, Laos, Myanmar, Thailand, Vietnam)
+    Spatial resolution: 5 zones
+    Temporal interval: 2030-2050
+    Temporal sampling: Full year (8,760 contiguous hours per milestone year)
+    Temporal resolution: 1-hour time steps
+    Optimization periods: 1
+    Energy carriers:
+      - Electricity
+    Demand sectors:
+      - Electricity (aggregate)
+    Supply and transformation:
+      - Renewables Variable
+      - Renewables Dispatchable
+      - Conventional Power
+    Storage and networks:
+      - Power Grid
+      - Short Term Storage
+      - Long Term Storage
+    Policy: National CO2 emission caps (2030-2050)
+    Realistic: true
+    Realistic motivation: >-
+      Full-resolution (8,760 hours/year across three milestone years)
+      research-grade power system expansion model for Mainland Southeast Asia
+      incorporating 95 plant-level cascading hydropower stations with hourly
+      river routing delays, multi-duration storage, and weather-synchronized
+      hourly demand and variable renewable profiles.
+    Notes: >-
+      Model equations follow PREP-SHOT (Liu & He, 2023, Nature Water 1,
+      778-789, https://doi.org/10.1038/s44221-023-00126-0). Three milestone
+      years (2030, 2040, 2050) are optimized jointly in a single
+      perfect-foresight LP with fixed-head linear cascading hydropower (95
+      stations, 57 river links). Variable and constraint names are anonymized
+      (c*, r*). Built with PREP-SHOT's default internal numerical scaling (Mm3
+      reservoir storage, ktCO2 sparse emission reduction tree).
